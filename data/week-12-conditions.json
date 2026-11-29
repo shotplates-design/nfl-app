@@ -1,6 +1,6 @@
 {
  "week": 12,
- "updated": "2026-11-29T16:09:41-05:00",
+ "updated": "2026-11-29T17:46:28-05:00",
  "games": [
   {
    "away": "GB",
@@ -962,6 +962,15 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "CIN",
+     "player": "Joe Burrow",
+     "position": "QB",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Bengals coach Zac Taylor noted following Sunday's 19-9 win over the Saints that Burrow is dealing with some ankle soreness in the wake of the contest, according to Jay Morrison of SI.com.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "NO",
      "player": "Quincy Riley",
      "position": "CB",
@@ -1254,15 +1263,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "MIA",
-     "player": "Malik Washington",
-     "position": "WR",
-     "status": "Out",
-     "injury": "Knee",
-     "note": "Washington (knee) won't return to Sunday's game against the Jets.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "NYJ",
      "player": "Nate Lynn",
      "position": "DE",
@@ -1299,14 +1299,6 @@
     },
     {
      "team": "MIA",
-     "player": "Malik Willis",
-     "position": "QB",
-     "status": "IR",
-     "injury": "Abdomen",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "MIA",
      "player": "Austin Jackson",
      "position": "OT",
      "status": "Questionable",
@@ -1315,12 +1307,39 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "NYJ",
+     "player": "David Bailey",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Head coach Aaron Glenn told reporters after Sunday's 23-12 win over the Dolphins that Bailey will undergo an MRI on his knee, Brian Costello of the New York Post reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Malik Washington",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Washington (knee) won't return to Sunday's game against the Jets.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "MIA",
      "player": "Ronnie Harrison Jr.",
      "position": "LB",
      "status": "Questionable",
      "injury": "Wrist",
-     "note": "Harrison (wrist) is questionable to return to Sunday's game against the Jets.",
+     "note": "Harrison (wrist) has been ruled out for the rest of Sunday's game against the Jets.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Willie Gay Jr.",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Neck",
+     "note": "Gay (neck) is questionable to return to Sunday's game against the Jets.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1470,9 +1489,9 @@
      "team": "ATL",
      "player": "Delarrin Turner-Yell",
      "position": "S",
-     "status": "Questionable",
+     "status": "Doubtful",
      "injury": "Wrist",
-     "note": "Turner-Yell (wrist) is questionable to return to Sunday's game against the Vikings, Tori McElhaney of the Falcons' official site reports.",
+     "note": "Head coach Kevin Stefanski said after Sunday's 28-14 loss to the Vikings that Turner-Yell will require surgery for a dislocated wrist, Marc Raimondi of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1526,15 +1545,6 @@
      "status": "Out",
      "injury": "Coach's Decision",
      "note": "inactive",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Brenton Strange",
-     "position": "TE",
-     "status": "Out",
-     "injury": "Concussion",
-     "note": "out",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1661,12 +1671,21 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "JAX",
+     "player": "Brenton Strange",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Concussion",
+     "note": "Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "TEN",
      "player": "Chandler Zavala",
      "position": "G",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Zavala (hamstring) has been ruled out for the remainder of Sunday's game against the Jaguars.",
+     "note": "Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1872,7 +1891,7 @@
      "position": "DE",
      "status": "Questionable",
      "injury": "Eye",
-     "note": "Anderson (eye) has been ruled out for the rest of Sunday's game against the Ravens.",
+     "note": "Anderson was sent to a local hospital for further evaluation for an eye injury that he sustained during the Texans' 26-23 overtime win over Ravens on Sunday, DJ Bien-Aime of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -2032,6 +2051,24 @@
      "status": "IR",
      "injury": "Shoulder",
      "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAC",
+     "player": "Derius Davis",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Head",
+     "note": "Davis (head) is questionable to return to Sunday's game against the Patriots.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAC",
+     "player": "Logan Taylor",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Head",
+     "note": "Taylor (head) is questionable to return to Sunday's game against the Patriots.",
+     "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
    "with_without": [],
@@ -2171,6 +2208,24 @@
      "position": "DT",
      "status": "IR",
      "injury": "Knee",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ARI",
+     "player": "Cody Simon",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Shoulder",
+     "note": "Simon (shoulder) is questionable to return to Sunday's game against the Commanders, Josh Weinfuss of ESPN.com reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Luke McCaffrey",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Head",
+     "note": "McCaffrey is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Cardinals.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -2319,6 +2374,15 @@
      "position": "DT",
      "status": "IR",
      "injury": "Foot",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SEA",
+     "player": "Anthony Bradford",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
