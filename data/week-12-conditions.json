@@ -1,6 +1,6 @@
 {
  "week": 12,
- "updated": "2026-11-28T21:55:16-05:00",
+ "updated": "2026-11-29T16:09:41-05:00",
  "games": [
   {
    "away": "GB",
@@ -34,15 +34,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "LAR",
-     "player": "Desjuan Johnson",
-     "position": "DE",
-     "status": "Out",
-     "injury": "Coach's Decision",
-     "note": "inactive",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "GB",
      "player": "Donovan Jennings",
      "position": "G",
@@ -66,16 +57,7 @@
      "position": "RB",
      "status": "Out",
      "injury": "Finger",
-     "note": "Jacobs (finger) is listed as inactive Wednesday at the Rams, Tom Pelissero of Netflix reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "GB",
-     "player": "Luke Musgrave",
-     "position": "TE",
-     "status": "Out",
-     "injury": "Neck",
-     "note": "Packers head coach Matt LaFleur said Saturday that he doesn't anticipate Musgrove (neck) returning from the PUP list this season, according to NFL reporter Jason B. Hirschhorn.",
+     "note": "Jacobs (finger) \"is expected to play\" next Sunday in New Orleans, Ian Rapoport of NFL Network reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -153,7 +135,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Watson (concussion) has been ruled out for the rest of Wednesday's game against the Rams.",
+     "note": "Ian Rapoport of NFL Network reported Sunday that \"there's some hope\" that Watson (concussion) plays next Sunday at New Orleans.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -443,14 +425,6 @@
     },
     {
      "team": "DAL",
-     "player": "DaRon Bland",
-     "position": "CB",
-     "status": "IR",
-     "injury": "Ankle",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "DAL",
      "player": "Devin Moore",
      "position": "CB",
      "status": "IR",
@@ -606,7 +580,7 @@
      "position": "RB",
      "status": "Out",
      "injury": "Groin",
-     "note": "inactive",
+     "note": "Walker (groin) participated in Sunday's practice, according to Pete Sweeney of the Kansas City Star.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -668,7 +642,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Head coach Andy Reid said Royals suffered a sprained ankle during Thursday's 13-10 loss in Buffalo, Charles Goldman of AtoZSports.com reports.",
+     "note": "Chiefs head coach Andy Reid said that Royals (ankle) won't participate in Sunday's practice, Sam McDowell of The Kansas City Star reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -697,15 +671,6 @@
     "note": "Weather not set by the injury refresh."
    },
    "injuries": [
-    {
-     "team": "PIT",
-     "player": "Alex Highsmith",
-     "position": "LB",
-     "status": "Out",
-     "injury": "Ankle",
-     "note": "Highsmith (ankle) has been ruled out for Friday's game against the Broncos, Teresa Varley of the Steelers' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
     {
      "team": "PIT",
      "player": "Cole Holcomb",
@@ -815,14 +780,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "PIT",
-     "player": "Ben Skowronek",
-     "position": "WR",
-     "status": "IR",
-     "injury": "Calf",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "DEN",
      "player": "Caleb Lohner",
      "position": "TE",
@@ -890,12 +847,39 @@
    },
    "injuries": [
     {
+     "team": "NO",
+     "player": "Asim Richards",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Richards (knee) is inactive for Sunday's game against the Bengals.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CIN",
+     "player": "Brian Parker II",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NO",
+     "player": "CJ Donaldson",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Donaldson (coach's decision) is inactive for Sunday's game against the Bengals.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "CIN",
      "player": "Dalton Risner",
      "position": "G",
      "status": "Out",
      "injury": "Knee",
-     "note": "Risner (knee) is out for Sunday's game versus New Orleans, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -904,7 +888,61 @@
      "position": "TE",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Johnson (hamstring) has been ruled out for Sunday's game at Cincinnati, Katherine Terrell of ESPN.com reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CIN",
+     "player": "Landon Robinson",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CIN",
+     "player": "Myles Hinton",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NO",
+     "player": "Nathan Shepherd",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NO",
+     "player": "Taliese Fuaga",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Fuaga (knee) is inactive for Sunday's game against the Bengals.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CIN",
+     "player": "Tee Higgins",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Hamstring",
+     "note": "Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NO",
+     "player": "Zach Wilson",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Wilson (coach's decision) is inactive but will operate as the Saints' emergency third quarterback against the Bengals on Sunday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -924,48 +962,12 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "CIN",
-     "player": "Andrei Iosivas",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Thumb",
-     "note": "The Bengals activated from Iosivas (thumb) from injured reserve Saturday, but he is still listed as questionable for Sunday's game against the Saints, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "NO",
-     "player": "Asim Richards",
-     "position": "OT",
+     "player": "Quincy Riley",
+     "position": "CB",
      "status": "Questionable",
-     "injury": "Knee",
-     "note": "Richards (knee) is questionable for Sunday's game against the Bengals.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NO",
-     "player": "Noah Fant",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Calf",
-     "note": "Fant (calf) is questionable for Sunday's game against the Bengals, while Juwan Johnson (hamstring) has been ruled out, Matthew Paras of the New Orleans Times-Picayune reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NO",
-     "player": "Taliese Fuaga",
-     "position": "OT",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Fuaga (knee) is questionable for Sunday's game against the Bengals.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "CIN",
-     "player": "Tee Higgins",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Hamstring",
-     "note": "After not practicing Friday, Higgins (hamstring) is listed as questionable for Sunday's game against the Saints, Katherine Terrell of ESPN.com reports.",
+     "injury": "Back",
+     "note": "Riley (back) has been ruled out for the remainder of Sunday's game against the Bengals, Matthew Paras of The New Orleans Times-Picayune reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -991,7 +993,16 @@
      "position": "CB",
      "status": "Out",
      "injury": "Knee",
-     "note": "Ward (knee) has been ruled out for Sunday's game against the Giants.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "Dru Phillips",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Neck",
+     "note": "Phillips (neck) is inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1000,7 +1011,16 @@
      "position": "S",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Campbell (hamstring) has been ruled out for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "J.C. Davis",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1009,7 +1029,16 @@
      "position": "OT",
      "status": "Out",
      "injury": "Knee",
-     "note": "Travis (knee) has been ruled out for Sunday's game against the Giants.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "Jason Pinnock",
+     "position": "S",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1018,7 +1047,16 @@
      "position": "DT",
      "status": "Out",
      "injury": "Calf",
-     "note": "Tillery (calf) has been ruled out for Sunday's game against the Giants, Abby Halpin of the Colts' official site reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "Josh Sills",
+     "position": "G",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1027,7 +1065,16 @@
      "position": "RB",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "McGowan (hamstring) has been ruled out for Sunday's game against the Giants.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "IND",
+     "player": "Shane Buechele",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Buechele (coach's decision) is inactive but will serve as the Colts' emergency third quarterback against the Giants on Sunday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1036,7 +1083,16 @@
      "position": "DT",
      "status": "Out",
      "injury": "Illness",
-     "note": "Harris (illness) has been ruled out for Sunday's game against the Colts.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "Theo Johnson",
+     "position": "TE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Johnson (coach's decision) is a healthy inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1045,7 +1101,7 @@
      "position": "TE",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Mallory (hamstring) has been ruled out for Sunday's game against the Giants.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1074,29 +1130,29 @@
     },
     {
      "team": "IND",
-     "player": "Cam Taylor-Britt",
-     "position": "CB",
+     "player": "Arden Key",
+     "position": "DE",
      "status": "Questionable",
-     "injury": "Groin",
-     "note": "The Colts activated Taylor-Britt (groin) from injured reserve Saturday, and he remains questionable for Sunday's tilt against the Giants.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "IND",
-     "player": "Drew Ogletree",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Ogletree (knee) is officially listed as questionable for Sunday's game versus the Giants.",
+     "injury": "Calf",
+     "note": "Key (calf) is questionable to return to Sunday's game against the Giants.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
      "team": "NYG",
-     "player": "Dru Phillips",
+     "player": "Colton Hood",
      "position": "CB",
      "status": "Questionable",
-     "injury": "Neck",
-     "note": "Phillips (neck) has been downgraded to questionable for Sunday's matchup against Indianapolis, Dan Salomone of the Giants' official site reports.",
+     "injury": "Ankle",
+     "note": "Hood (ankle) is questionable to return to Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "Tyler Nubin",
+     "position": "S",
+     "status": "Questionable",
+     "injury": "Concussion",
+     "note": "Nubin (head) is being evaluated for a concussion, Dan Salomone of the Giants' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1122,7 +1178,25 @@
      "position": "P",
      "status": "Out",
      "injury": "Groin",
-     "note": "Pinion (groin) has been ruled out for Sunday's game against the Jets.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Caedan Wallace",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Christian Haynes",
+     "position": "G",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1131,7 +1205,34 @@
      "position": "WR",
      "status": "Out",
      "injury": "Quadriceps",
-     "note": "Wayne (quadriceps) has been ruled out for Sunday's game against the Jets.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYJ",
+     "player": "Jarvis Brownlee Jr.",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Jaylin Simpson",
+     "position": "S",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYJ",
+     "player": "Jelani Woods",
+     "position": "TE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1140,7 +1241,34 @@
      "position": "CB",
      "status": "Out",
      "injury": "Neck",
-     "note": "Brents (neck/shoulder) has been ruled out for Sunday's game against the Jets, Barry Jackson of the Miami Herald reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Justin Joly",
+     "position": "TE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Joly (coach's decision) is inactive for Sunday's matchup against the Jets, Alain Poupart of SI.com reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIA",
+     "player": "Malik Washington",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Washington (knee) won't return to Sunday's game against the Jets.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYJ",
+     "player": "Nate Lynn",
+     "position": "DE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1149,7 +1277,16 @@
      "position": "WR",
      "status": "Out",
      "injury": "Ankle",
-     "note": "Head coach Aaron Glenn announced Friday that Cooper (ankle/groin) will remain out for Sunday's game against the Dolphins, Brian Costello of the New York Post reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYJ",
+     "player": "Trevin Wallace",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1169,12 +1306,12 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "NYJ",
-     "player": "Harrison Phillips",
-     "position": "DT",
+     "team": "MIA",
+     "player": "Austin Jackson",
+     "position": "OT",
      "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Phillips (ankle) is questionable for Sunday's game against the Dolphins.",
+     "injury": "Knee",
+     "note": "Jackson (knee) is questionable to return to Sunday's game against the Jets.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1182,8 +1319,8 @@
      "player": "Ronnie Harrison Jr.",
      "position": "LB",
      "status": "Questionable",
-     "injury": "Hamstring",
-     "note": "The Dolphins activated Harrison (hamstring) from injured reserve Saturday.",
+     "injury": "Wrist",
+     "note": "Harrison (wrist) is questionable to return to Sunday's game against the Jets.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1209,7 +1346,34 @@
      "position": "CB",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Bowman (hamstring) has been ruled out for Sunday's game against the Vikings, Will McFadden of the Falcons' official site reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Blake Cashman",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Back",
+     "note": "Cashman (back) is inactive for Sunday's game against the Falcons.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Cameron Williams",
+     "position": "OL",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Carson Wentz",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Wentz (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Falcons.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1218,7 +1382,7 @@
      "position": "OT",
      "status": "Out",
      "injury": "Shoulder",
-     "note": "Darrisaw (shoulder) has been ruled out for Sunday's game against the Falcons.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1227,7 +1391,7 @@
      "position": "S",
      "status": "Out",
      "injury": "Foot",
-     "note": "Hellams (foot) has been ruled out for Sunday's game against the Vikings.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1236,7 +1400,16 @@
      "position": "CB",
      "status": "Out",
      "injury": "Thigh",
-     "note": "Rodgers (quadriceps) is officially out for Sunday's game versus Atlanta.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Jack Strand",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Strand (coach's decision) is inactive as the emergency third quarterback for Sunday's game against the Vikings.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1245,7 +1418,7 @@
      "position": "WR",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Dotson (hamstring) wasn't spotted at practice Friday, Daniel Flick of the Atlanta Journal-Constitution reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1254,7 +1427,7 @@
      "position": "WR",
      "status": "Out",
      "injury": "Thumb",
-     "note": "Addison (thumb) has been ruled out for Sunday's game against the Falcons, Dane Mizutani of the St. Paul Pioneer Press reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1263,7 +1436,25 @@
      "position": "G",
      "status": "Out",
      "injury": "Back",
-     "note": "Bergeron (back) has been ruled out for Sunday's game against the Vikings, Will McFadden of the Falcons' official site reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Max Brosmer",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Theo Jackson",
+     "position": "S",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1272,25 +1463,25 @@
      "position": "WR",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Branch (hamstring) has been ruled out for Sunday's game at Minnesota, Will McFadden of the Falcons' official site reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "MIN",
-     "player": "Blake Cashman",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Back",
-     "note": "Cashman (back) has been deemed questionable to suit up Sunday against Atlanta.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "MIN",
-     "player": "Harrison Smith",
+     "team": "ATL",
+     "player": "Delarrin Turner-Yell",
      "position": "S",
      "status": "Questionable",
-     "injury": "Thigh",
-     "note": "Smith (thigh) is listed as questionable for Sunday's game against the Falcons, Emily Leiker of The Minnesota Star Tribune reports.",
+     "injury": "Wrist",
+     "note": "Turner-Yell (wrist) is questionable to return to Sunday's game against the Vikings, Tori McElhaney of the Falcons' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Mike Ford Jr.",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "Ribs",
+     "note": "Ford (ribs/ankle) is questionable to return to Sunday's game against the Vikings, William McFadden of the Falcons' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1312,11 +1503,38 @@
    "injuries": [
     {
      "team": "JAX",
+     "player": "Albert Regis",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
      "player": "Bhayshul Tuten",
      "position": "RB",
      "status": "Out",
      "injury": "Ankle",
-     "note": "Tuten (ankle) wasn't spotted at Friday's practice, Demetrius Harvey of the Florida Times-Union reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
+     "player": "Brandon Crenshaw-Dickson",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Brenton Strange",
+     "position": "TE",
+     "status": "Out",
+     "injury": "Concussion",
+     "note": "out",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1325,7 +1543,70 @@
      "position": "CB",
      "status": "Out",
      "injury": "Neck",
-     "note": "Flott (neck) has been ruled out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
+     "player": "Corey Thornton",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Danny Striggow",
+     "position": "DE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Jalen Huskey",
+     "position": "S",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Matt Dickerson",
+     "position": "DE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
+     "player": "Matthew Wright",
+     "position": "PK",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Wright (coach's decision) is inactive for Sunday's game against the Jaguars.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
+     "player": "Mohamoud Diabate",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
+     "player": "Nazir Stackhouse",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1334,7 +1615,7 @@
      "position": "WR",
      "status": "Out",
      "injury": "Shoulder",
-     "note": "Washington (shoulder) will be out for Sunday's game against the Titans and is considered week-to-week moving forward, Demetrius Harvey of the Florida Times-Union reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1343,7 +1624,7 @@
      "position": "S",
      "status": "Out",
      "injury": "Knee",
-     "note": "Burgess (knee) has been ruled out ahead of Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1371,12 +1652,57 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "TEN",
+     "player": "Alontae Taylor",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "Neck",
+     "note": "Taylor (neck) has been ruled out for the rest of Sunday's game against the Jaguars.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
+     "player": "Chandler Zavala",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Hamstring",
+     "note": "Zavala (hamstring) has been ruled out for the remainder of Sunday's game against the Jaguars.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "JAX",
-     "player": "Robert Hainsey",
-     "position": "C",
+     "player": "Jarrian Jones",
+     "position": "CB",
      "status": "Questionable",
      "injury": "Knee",
-     "note": "Hainsey (knee) is questionable for Sunday's game against the Titans.",
+     "note": "Jones (knee) has been ruled out for the remainder of Sunday's game against the Titans.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Kaevon Merriweather",
+     "position": "S",
+     "status": "Questionable",
+     "injury": "Foot",
+     "note": "Merriweather (foot) has been ruled out for the rest of Sunday's game against the Titans.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Walker Little",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Little (knee) has been ruled out for the rest of Sunday's game against the Titans.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Wyatt Milum",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Concussion",
+     "note": "Milum has entered the league's concussion protocol and will not return to Sunday's game against the Titans.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1397,12 +1723,48 @@
    },
    "injuries": [
     {
+     "team": "BAL",
+     "player": "Adam Randall",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "BAL",
+     "player": "Aeneas Peebles",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
+     "player": "Blake Fisher",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "HOU",
      "player": "Brevin Jordan",
      "position": "TE",
      "status": "Out",
      "injury": "Finger",
-     "note": "Jordan (foot) has been ruled out for Sunday's game against the Ravens.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "BAL",
+     "player": "Chandler Rivers",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1411,7 +1773,16 @@
      "position": "DE",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Hunter (hamstring) has been ruled out for Sunday's game against the Ravens.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "BAL",
+     "player": "Elijah Sarratt",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Sarratt (coach's decision) is inactive for Sunday's game against the Texans.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1420,7 +1791,7 @@
      "position": "S",
      "status": "Out",
      "injury": "Knee",
-     "note": "Hawkins (knee) has been ruled out for Sunday's game against the Texans, Ryan Mink of the Ravens' official site reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1429,7 +1800,7 @@
      "position": "WR",
      "status": "Out",
      "injury": "Hip",
-     "note": "Boutte (hip) has been ruled out for Sunday's game against the Ravens.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1438,7 +1809,16 @@
      "position": "G",
      "status": "Out",
      "injury": "Neck",
-     "note": "Rutledge (neck) has been ruled out for Sunday's game against the Ravens.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
+     "player": "Nate Thomas",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1447,7 +1827,7 @@
      "position": "DT",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "Madubuike (hamstring) has been ruled out for Sunday's game against Houston, Ryan Mink of the Ravens' official site reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1456,16 +1836,43 @@
      "position": "G",
      "status": "Out",
      "injury": "Hand",
-     "note": "Ioane (hand) has been ruled out for Sunday's game against the Texans.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
      "team": "HOU",
-     "player": "Jake Hummel",
+     "player": "Ed Ingram",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Shoulder",
+     "note": "Ingram (shoulder) has been ruled out for the rest of Sunday's game against the Ravens.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
+     "player": "Jake Hansen",
      "position": "LB",
      "status": "Questionable",
-     "injury": "Abdomen",
-     "note": "questionable",
+     "injury": "Back",
+     "note": "Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
+     "player": "Wade Woodaz",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Woodaz (ankle) has been ruled out for the rest of Sunday's game against the Ravens.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
+     "player": "Will Anderson Jr.",
+     "position": "DE",
+     "status": "Questionable",
+     "injury": "Eye",
+     "note": "Anderson (eye) has been ruled out for the rest of Sunday's game against the Ravens.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1486,12 +1893,30 @@
    },
    "injuries": [
     {
+     "team": "LAC",
+     "player": "Akheem Mesidor",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Mesidor (ankle) is inactive for Sunday's game against the Patriots.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAC",
+     "player": "Brenen Thompson",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Hamstring",
+     "note": "Thompson (hamstring) is inactive for Sunday's game against New England.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "NE",
      "player": "Carlton Davis III",
      "position": "CB",
      "status": "Out",
      "injury": "Knee",
-     "note": "Davis (knee) has been ruled out for Sunday's game against the Chargers, Evan Lazar of the Patriots' official site reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1500,7 +1925,16 @@
      "position": "LB",
      "status": "Out",
      "injury": "Knee",
-     "note": "Henley (knee) is listed as out for Sunday's game versus New England, Omar Navarro of the Chargers' official site reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Dametrious Crownover",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1509,7 +1943,25 @@
      "position": "QB",
      "status": "Out",
      "injury": "Lower Leg",
-     "note": "For now, Maye -- who suffered a fractured right fibula during a Week 10 loss to the Lions -- remains on the Patriots' 53-man roster rather than injured reserve, with coach Mike Vrabel citing the \"balance\" the team is hoping to strike wit...",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAC",
+     "player": "Isas Waxter",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Personal",
+     "note": "Waxter (personal) has been ruled out for Sunday's game against the Patriots.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Joshua Farmer",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1518,7 +1970,7 @@
      "position": "QB",
      "status": "Out",
      "injury": "Concussion",
-     "note": "Herbert (concussion) has been ruled out for Sunday's game against the Patriots.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1527,7 +1979,34 @@
      "position": "RB",
      "status": "Out",
      "injury": "Knee",
-     "note": "Mitchell (knee) has been ruled out for Sunday's game against the Patriots.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Marcus Bryant",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAC",
+     "player": "Tarheeb Still",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Still (ankle) is inactive for Sunday's game against the Patriots.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Walter Rouse",
+     "position": "OL",
+     "status": "Out",
+     "injury": "Concussion",
+     "note": "Rouse (concussion) is inactive for Sunday's game against the Chargers.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1553,105 +2032,6 @@
      "status": "IR",
      "injury": "Shoulder",
      "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "Akheem Mesidor",
-     "position": "LB",
-     "status": "Doubtful",
-     "injury": "Ankle",
-     "note": "Mesidor (ankle) is listed as doubtful for Sunday's game versus the Patriots, Omar Navarro of the Chargers' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "Brenen Thompson",
-     "position": "WR",
-     "status": "Doubtful",
-     "injury": "Hamstring",
-     "note": "Thompson (hamstring) is listed as doubtful for Sunday's game against the Patriots, Omar Navarro of the Chargers' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NE",
-     "player": "Alijah Vera-Tucker",
-     "position": "G",
-     "status": "Questionable",
-     "injury": "Hamstring",
-     "note": "The Patriots activated Vera-Tucker (hamstring) from injured reserve Saturday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NE",
-     "player": "Christian Barmore",
-     "position": "DT",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Barmore (knee) is questionable for Sunday's game against the Chargers.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "Dalvin Tomlinson",
-     "position": "DT",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Tomlinson (knee) did not participate in Wednesday's practice.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "David Njoku",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Shoulder",
-     "note": "Njoku (shoulder) is listed as questionable for Sunday's game against New England.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "Kendall Williamson",
-     "position": "S",
-     "status": "Questionable",
-     "injury": "Calf",
-     "note": "Williamson (calf) is questionable for Sunday's game against the Patriots.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NE",
-     "player": "Reggie Gilliam",
-     "position": "FB",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Gilliam (knee) is questionable for Sunday's game against the Chargers.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "Tarheeb Still",
-     "position": "CB",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Still (ankle) is officially listed as questionable for Sunday's game versus the Patriots, Omar Navarro of the Chargers' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
-     "player": "Tuli Tuipulotu",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Tuipulotu (ankle) is listed as questionable for Sunday's game against the Patriots, Omar Navarro of the Chargers' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NE",
-     "player": "Walter Rouse",
-     "position": "OL",
-     "status": "Questionable",
-     "injury": "Concussion",
-     "note": "Rouse (concussion) is officially listed as questionable for Sunday's game against the Chargers.",
-     "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
    "with_without": [],
@@ -1676,7 +2056,25 @@
      "position": "CB",
      "status": "Out",
      "injury": "Ankle",
-     "note": "Robertson (ankle) has been ruled out for Sunday's game against the Cardinals, John Keim of ESPN.com reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ARI",
+     "player": "Andrew Billings",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Athan Kaliakmanis",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1685,7 +2083,16 @@
      "position": "QB",
      "status": "Out",
      "injury": "Back",
-     "note": "Beck (back) will not play Sunday against the Commanders, coach Mike LaFleur said Friday, Josh Weinfuss of ESPN.com reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ARI",
+     "player": "Joey Aguilar",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1694,7 +2101,52 @@
      "position": "G",
      "status": "Out",
      "injury": "Ankle",
-     "note": "Gaines (ankle) is out for Sunday's game versus Washington, Josh Weinfuss of ESPN.com reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ARI",
+     "player": "Kingsley Eguakun",
+     "position": "C",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Ricky Barber",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Robert Henry Jr.",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ARI",
+     "player": "Starling Thomas V",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Tanoa Togiai",
+     "position": "G",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1720,24 +2172,6 @@
      "status": "IR",
      "injury": "Knee",
      "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "ARI",
-     "player": "Hunter Long",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Long (ankle) is questionable for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "ARI",
-     "player": "Karson Sharar",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Groin",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
    "with_without": [],
@@ -1762,7 +2196,7 @@
      "position": "OT",
      "status": "Out",
      "injury": "Ankle",
-     "note": "Lucas (ankle) has been ruled out for Sunday's game against the 49ers, Brady Henderson of ESPN.com reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1771,7 +2205,52 @@
      "position": "QB",
      "status": "Out",
      "injury": "Ankle",
-     "note": "Head coach Kyle Shanahan said Friday that Purdy (ankle) has been ruled out for Sunday's game versus the Seahawks, Jennifer Lee Chan of NBC Sports Bay Area reports.",
+     "note": "Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) \"is not guaranteed to make it back\" for a Week 13 road matchup with the Giants on Sunday, Dec. 6.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SEA",
+     "player": "Chase Lundt",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SEA",
+     "player": "Emanuel Wilson",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SF",
+     "player": "Enrique Cruz Jr.",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SF",
+     "player": "Ephesians Prysock",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SEA",
+     "player": "Jalen Milroe",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Milroe (coach's decision) is inactive but will operate as the emergency third quarterback against the 49ers on Sunday, Brady reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1780,7 +2259,7 @@
      "position": "DT",
      "status": "Out",
      "injury": "Toe",
-     "note": "Reed (toe) has been ruled out for Sunday's game against the 49ers.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1789,7 +2268,16 @@
      "position": "WR",
      "status": "Out",
      "injury": "Groin",
-     "note": "Watkins (groin) has been ruled out for Sunday's game against the Seahawks.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SF",
+     "player": "Khalid Kareem",
+     "position": "DE",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1798,7 +2286,7 @@
      "position": "G",
      "status": "Out",
      "injury": "Knee",
-     "note": "Head coach Mike Macdonald told reporters Wednesday that Nelson (knee) will not play against the 49ers on Sunday, Brady Henderson of ESPN.com reports.",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1831,42 +2319,6 @@
      "position": "DT",
      "status": "IR",
      "injury": "Foot",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "SF",
-     "player": "Dre Greenlaw",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Neck",
-     "note": "Greenlaw (neck) is officially listed as questionable for Sunday's game versus the Seahawks.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "SF",
-     "player": "Mike Evans",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Achilles",
-     "note": "Evans (Achilles) is listed as questionable for Sunday's contest against the Seahawks, Matt Maiocco of NBC Sports Bay Area reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "SF",
-     "player": "Siran Neal",
-     "position": "S",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "SF",
-     "player": "Upton Stout",
-     "position": "CB",
-     "status": "Questionable",
-     "injury": "Shoulder",
-     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1953,7 +2405,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Bowers (ankle) will be listed as questionable for Sunday night's game against the Browns, Adam Hill of the Las Vegas Review-Journal reports.",
+     "note": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1962,7 +2414,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Quadriceps",
-     "note": "Boston (quadriceps) wasn't present for Friday's practice, Mary Kay Cabot of the Cleveland Plain Dealerreports.",
+     "note": "Boston (quadriceps) remains listed as questionable for Sunday's game against the Raiders but is considered a \"long shot\" to play, barring a surprise, Jeremy Fowler of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2106,7 +2558,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Wrist",
-     "note": "Franks (wrist) is questionable for Monday night's game against the Bucs.",
+     "note": "Franks (wrist) is questionable for Monday night's game against Tampa Bay.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
