@@ -1,0 +1,897 @@
+{
+ "season": 2026,
+ "week": 13,
+ "schedule_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13",
+ "schedule_checked": "2026-12-04",
+ "byes": [
+  "bal",
+  "ind",
+  "lv",
+  "nyj"
+ ],
+ "notes": "Kickoffs from the ESPN public scoreboard (nflverse schedule if ESPN is unavailable). Team edges from nflverse season stats entering this week. No betting lines.",
+ "games": [
+  {
+   "away": "Chiefs",
+   "home": "Rams",
+   "kickoff": "2026-12-03T20:15:00-05:00",
+   "network": "PRIME",
+   "venue": "SoFi Stadium",
+   "analysis": {
+    "away_team": "Chiefs",
+    "home_team": "Rams",
+    "overall_edge": 0.0488,
+    "lean": "Chiefs slight matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.8281,
+      "home": 0.7031,
+      "edge": 0.125
+     },
+     "rushing": {
+      "away": 0.8281,
+      "home": 0.8594,
+      "edge": -0.0312
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.6484,
+      "home": 0.5469,
+      "edge": 0.1016
+     },
+     "third_down": {
+      "away": 0.8125,
+      "home": 0.8125,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Pass protection",
+    "Receiving ball security",
+    "Pass TD prevention",
+    "Pass defense",
+    "Pass coverage"
+   ],
+   "away_weaknesses": [
+    "Pass rush",
+    "Forced fumbles",
+    "off_3rd_attempts",
+    "Fumble recoveries",
+    "Rush ball security"
+   ],
+   "home_strengths": [
+    "Rush TD prevention",
+    "Pass protection",
+    "Pass coverage",
+    "Forced fumbles",
+    "Interceptions"
+   ],
+   "home_weaknesses": [
+    "Fumble recoveries",
+    "Ball security through the air",
+    "Receiving efficiency",
+    "Pass rush",
+    "off_3rd_attempts"
+   ]
+  },
+  {
+   "away": "Lions",
+   "home": "Falcons",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "CBS",
+   "venue": "Mercedes-Benz Stadium",
+   "analysis": {
+    "away_team": "Lions",
+    "home_team": "Falcons",
+    "overall_edge": -0.0645,
+    "lean": "Falcons slight matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.7031,
+      "home": 0.4844,
+      "edge": 0.2188
+     },
+     "rushing": {
+      "away": 0.6094,
+      "home": 0.7188,
+      "edge": -0.1094
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.5,
+      "home": 0.8672,
+      "edge": -0.3672
+     },
+     "third_down": {
+      "away": 0.2812,
+      "home": 0.2812,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Rush first-down rate",
+    "Pass rush",
+    "Pass efficiency",
+    "QB/pass rating",
+    "Rush efficiency"
+   ],
+   "away_weaknesses": [
+    "Fumble recoveries",
+    "Pass TD prevention",
+    "Interceptions",
+    "Forced fumbles",
+    "Pass coverage"
+   ],
+   "home_strengths": [
+    "Rush efficiency",
+    "Rush first-down rate",
+    "off_3rd_attempts",
+    "Pass protection",
+    "Forced fumbles"
+   ],
+   "home_weaknesses": [
+    "Ball security through the air",
+    "QB/pass rating",
+    "Interceptions",
+    "Third-down conversion",
+    "Receiving first-down rate"
+   ]
+  },
+  {
+   "away": "Jaguars",
+   "home": "Bears",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "FOX",
+   "venue": "Soldier Field",
+   "analysis": {
+    "away_team": "Jaguars",
+    "home_team": "Bears",
+    "overall_edge": -0.0234,
+    "lean": "very close matchup",
+    "categories": {
+     "passing": {
+      "away": 0.6094,
+      "home": 0.6562,
+      "edge": -0.0469
+     },
+     "rushing": {
+      "away": 0.2188,
+      "home": 0.7344,
+      "edge": -0.5156
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.8281,
+      "home": 0.3594,
+      "edge": 0.4688
+     },
+     "third_down": {
+      "away": 0.7969,
+      "home": 0.7969,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Receiving first-down rate",
+    "Pass efficiency",
+    "Receiving efficiency",
+    "Rush ball security",
+    "Interceptions"
+   ],
+   "away_weaknesses": [
+    "Forced fumbles",
+    "Pass rush",
+    "Fumble recoveries",
+    "Rush efficiency",
+    "Rush first-down rate"
+   ],
+   "home_strengths": [
+    "Third-down conversion",
+    "Pass rush",
+    "Fumble recoveries",
+    "Pass TD prevention",
+    "Rush efficiency"
+   ],
+   "home_weaknesses": [
+    "Run defense",
+    "Rush ball security",
+    "off_3rd_attempts",
+    "Receiving ball security",
+    "Pass defense"
+   ]
+  },
+  {
+   "away": "Bengals",
+   "home": "Browns",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "CBS",
+   "venue": "Huntington Bank Field",
+   "analysis": {
+    "away_team": "Bengals",
+    "home_team": "Browns",
+    "overall_edge": 0.2031,
+    "lean": "Bengals clear matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.7969,
+      "home": 0.5312,
+      "edge": 0.2656
+     },
+     "rushing": {
+      "away": 0.2656,
+      "home": 0.1875,
+      "edge": 0.0781
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.8438,
+      "home": 0.375,
+      "edge": 0.4688
+     },
+     "third_down": {
+      "away": 0.5703,
+      "home": 0.5703,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "QB/pass rating",
+    "Passing TD production",
+    "off_3rd_attempts",
+    "Pass efficiency",
+    "Third-down conversion"
+   ],
+   "away_weaknesses": [
+    "Run defense",
+    "Rush efficiency",
+    "Receiving ball security",
+    "Interceptions",
+    "Receiving efficiency"
+   ],
+   "home_strengths": [
+    "Ball security through the air",
+    "Pass rush",
+    "Forced fumbles",
+    "Rush TD prevention",
+    "Pass defense"
+   ],
+   "home_weaknesses": [
+    "Pass protection",
+    "Rush first-down rate",
+    "Passing TD production",
+    "Rush efficiency",
+    "Third-down conversion"
+   ]
+  },
+  {
+   "away": "Commanders",
+   "home": "Titans",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "CBS",
+   "venue": "Nissan Stadium",
+   "analysis": {
+    "away_team": "Commanders",
+    "home_team": "Titans",
+    "overall_edge": -0.0918,
+    "lean": "Titans clear matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.2031,
+      "home": 0.375,
+      "edge": -0.1719
+     },
+     "rushing": {
+      "away": 0.5625,
+      "home": 0.7031,
+      "edge": -0.1406
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.4766,
+      "home": 0.5312,
+      "edge": -0.0547
+     },
+     "third_down": {
+      "away": 0.0938,
+      "home": 0.0938,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Fumble recoveries",
+    "Ball security through the air",
+    "Interceptions",
+    "Forced fumbles",
+    "Rush ball security"
+   ],
+   "away_weaknesses": [
+    "Third-down conversion",
+    "Pass TD prevention",
+    "Receiving ball security",
+    "Pass rush",
+    "Receiving efficiency"
+   ],
+   "home_strengths": [
+    "off_3rd_attempts",
+    "Ball security through the air",
+    "Pass protection",
+    "Rush first-down rate",
+    "Rush efficiency"
+   ],
+   "home_weaknesses": [
+    "Third-down conversion",
+    "Forced fumbles",
+    "Pass defense",
+    "Receiving first-down rate",
+    "Rush TD prevention"
+   ]
+  },
+  {
+   "away": "Packers",
+   "home": "Saints",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "FOX",
+   "venue": "Caesars Superdome",
+   "analysis": {
+    "away_team": "Packers",
+    "home_team": "Saints",
+    "overall_edge": 0.0059,
+    "lean": "very close matchup",
+    "categories": {
+     "passing": {
+      "away": 0.5,
+      "home": 0.5156,
+      "edge": -0.0156
+     },
+     "rushing": {
+      "away": 0.2188,
+      "home": 0.2969,
+      "edge": -0.0781
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.625,
+      "home": 0.5078,
+      "edge": 0.1172
+     },
+     "third_down": {
+      "away": 0.5547,
+      "home": 0.5547,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Interceptions",
+    "Receiving efficiency",
+    "Pass defense",
+    "Pass coverage",
+    "off_3rd_attempts"
+   ],
+   "away_weaknesses": [
+    "Rush efficiency",
+    "Rush first-down rate",
+    "Forced fumbles",
+    "Receiving ball security",
+    "Third-down conversion"
+   ],
+   "home_strengths": [
+    "Third-down conversion",
+    "Pass rush",
+    "Fumble recoveries",
+    "Passing TD production",
+    "Pass TD prevention"
+   ],
+   "home_weaknesses": [
+    "Rush ball security",
+    "off_3rd_attempts",
+    "Receiving efficiency",
+    "Rush efficiency",
+    "Pass efficiency"
+   ]
+  },
+  {
+   "away": "49ers",
+   "home": "Giants",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "FOX",
+   "venue": "MetLife Stadium",
+   "analysis": {
+    "away_team": "49ers",
+    "home_team": "Giants",
+    "overall_edge": 0.1074,
+    "lean": "49ers clear matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.9688,
+      "home": 0.625,
+      "edge": 0.3438
+     },
+     "rushing": {
+      "away": 0.5469,
+      "home": 0.625,
+      "edge": -0.0781
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.5391,
+      "home": 0.375,
+      "edge": 0.1641
+     },
+     "third_down": {
+      "away": 0.6484,
+      "home": 0.6484,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Pass efficiency",
+    "off_3rd_attempts",
+    "QB/pass rating",
+    "Receiving first-down rate",
+    "Run defense"
+   ],
+   "away_weaknesses": [
+    "Pass TD prevention",
+    "Pass rush",
+    "Pass coverage",
+    "Rush ball security",
+    "Third-down conversion"
+   ],
+   "home_strengths": [
+    "Pass defense",
+    "Interceptions",
+    "Receiving efficiency",
+    "Pass coverage",
+    "Receiving first-down rate"
+   ],
+   "home_weaknesses": [
+    "Receiving ball security",
+    "Forced fumbles",
+    "Pass rush",
+    "Fumble recoveries",
+    "Rush ball security"
+   ]
+  },
+  {
+   "away": "Chargers",
+   "home": "Buccaneers",
+   "kickoff": "2026-12-06T13:00:00-05:00",
+   "network": "CBS",
+   "venue": "Raymond James Stadium",
+   "analysis": {
+    "away_team": "Chargers",
+    "home_team": "Buccaneers",
+    "overall_edge": 0.0019,
+    "lean": "very close matchup",
+    "categories": {
+     "passing": {
+      "away": 0.375,
+      "home": 0.1719,
+      "edge": 0.2031
+     },
+     "rushing": {
+      "away": 0.625,
+      "home": 0.8281,
+      "edge": -0.2031
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.0938,
+      "home": 0.0859,
+      "edge": 0.0078
+     },
+     "third_down": {
+      "away": 0.4766,
+      "home": 0.4766,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Forced fumbles",
+    "Run defense",
+    "Interceptions",
+    "Fumble recoveries",
+    "Rush efficiency"
+   ],
+   "away_weaknesses": [
+    "Pass rush",
+    "Pass protection",
+    "Rush ball security",
+    "QB/pass rating",
+    "Passing TD production"
+   ],
+   "home_strengths": [
+    "Rush efficiency",
+    "Interceptions",
+    "Rush first-down rate",
+    "Pass coverage",
+    "Rush TD prevention"
+   ],
+   "home_weaknesses": [
+    "Passing TD production",
+    "Forced fumbles",
+    "Pass rush",
+    "Receiving first-down rate",
+    "Receiving efficiency"
+   ]
+  },
+  {
+   "away": "Dolphins",
+   "home": "Broncos",
+   "kickoff": "2026-12-06T16:05:00-05:00",
+   "network": "FOX",
+   "venue": "Empower Field at Mile High",
+   "analysis": {
+    "away_team": "Dolphins",
+    "home_team": "Broncos",
+    "overall_edge": 0.0781,
+    "lean": "Dolphins slight matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.5156,
+      "home": 0.125,
+      "edge": 0.3906
+     },
+     "rushing": {
+      "away": 0.3906,
+      "home": 0.4688,
+      "edge": -0.0781
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.5,
+      "home": 0.5,
+      "edge": 0.0
+     },
+     "third_down": {
+      "away": 0.0938,
+      "home": 0.0938,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Run defense",
+    "Receiving ball security",
+    "off_3rd_attempts",
+    "Interceptions",
+    "Rush TD prevention"
+   ],
+   "away_weaknesses": [
+    "Pass rush",
+    "Passing TD production",
+    "Fumble recoveries",
+    "Third-down conversion",
+    "QB/pass rating"
+   ],
+   "home_strengths": [
+    "Pass protection",
+    "Receiving ball security",
+    "Rush TD prevention",
+    "Pass rush",
+    "Pass defense"
+   ],
+   "home_weaknesses": [
+    "Third-down conversion",
+    "Rush efficiency",
+    "Pass efficiency",
+    "Receiving efficiency",
+    "QB/pass rating"
+   ]
+  },
+  {
+   "away": "Eagles",
+   "home": "Cardinals",
+   "kickoff": "2026-12-06T16:05:00-05:00",
+   "network": "FOX",
+   "venue": "State Farm Stadium",
+   "analysis": {
+    "away_team": "Eagles",
+    "home_team": "Cardinals",
+    "overall_edge": -0.084,
+    "lean": "Cardinals clear matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.1875,
+      "home": 0.25,
+      "edge": -0.0625
+     },
+     "rushing": {
+      "away": 0.3906,
+      "home": 0.5,
+      "edge": -0.1094
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.1953,
+      "home": 0.3594,
+      "edge": -0.1641
+     },
+     "third_down": {
+      "away": 0.6094,
+      "home": 0.6094,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Rush ball security",
+    "Receiving ball security",
+    "Ball security through the air",
+    "Pass TD prevention",
+    "Run defense"
+   ],
+   "away_weaknesses": [
+    "Fumble recoveries",
+    "Rush first-down rate",
+    "Interceptions",
+    "Pass protection",
+    "Receiving first-down rate"
+   ],
+   "home_strengths": [
+    "Rush ball security",
+    "Third-down conversion",
+    "Run defense",
+    "Receiving ball security",
+    "Passing TD production"
+   ],
+   "home_weaknesses": [
+    "off_3rd_attempts",
+    "Pass TD prevention",
+    "Pass coverage",
+    "Receiving efficiency",
+    "Pass efficiency"
+   ]
+  },
+  {
+   "away": "Panthers",
+   "home": "Vikings",
+   "kickoff": "2026-12-06T16:25:00-05:00",
+   "network": "CBS",
+   "venue": "U.S. Bank Stadium",
+   "analysis": {
+    "away_team": "Panthers",
+    "home_team": "Vikings",
+    "overall_edge": 0.1563,
+    "lean": "Panthers clear matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.6094,
+      "home": 0.5625,
+      "edge": 0.0469
+     },
+     "rushing": {
+      "away": 0.5625,
+      "home": 0.2188,
+      "edge": 0.3438
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.6016,
+      "home": 0.3672,
+      "edge": 0.2344
+     },
+     "third_down": {
+      "away": 0.3438,
+      "home": 0.3438,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Rush ball security",
+    "Fumble recoveries",
+    "Receiving first-down rate",
+    "Pass defense",
+    "Receiving efficiency"
+   ],
+   "away_weaknesses": [
+    "Rush TD prevention",
+    "Run defense",
+    "Receiving ball security",
+    "Pass protection",
+    "Third-down conversion"
+   ],
+   "home_strengths": [
+    "Pass coverage",
+    "Pass rush",
+    "Pass TD prevention",
+    "Interceptions",
+    "Fumble recoveries"
+   ],
+   "home_weaknesses": [
+    "Rush first-down rate",
+    "Receiving efficiency",
+    "Passing TD production",
+    "Receiving ball security",
+    "QB/pass rating"
+   ]
+  },
+  {
+   "away": "Bills",
+   "home": "Patriots",
+   "kickoff": "2026-12-06T16:25:00-05:00",
+   "network": "CBS",
+   "venue": "Gillette Stadium",
+   "analysis": {
+    "away_team": "Bills",
+    "home_team": "Patriots",
+    "overall_edge": -0.0059,
+    "lean": "very close matchup",
+    "categories": {
+     "passing": {
+      "away": 0.5938,
+      "home": 0.875,
+      "edge": -0.2812
+     },
+     "rushing": {
+      "away": 0.6406,
+      "home": 0.5625,
+      "edge": 0.0781
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.6484,
+      "home": 0.4688,
+      "edge": 0.1797
+     },
+     "third_down": {
+      "away": 0.5,
+      "home": 0.5,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Receiving efficiency",
+    "Rush first-down rate",
+    "Pass efficiency",
+    "Receiving first-down rate",
+    "Pass defense"
+   ],
+   "away_weaknesses": [
+    "Rush ball security",
+    "Ball security through the air",
+    "Forced fumbles",
+    "Passing TD production",
+    "Pass rush"
+   ],
+   "home_strengths": [
+    "Receiving efficiency",
+    "off_3rd_attempts",
+    "Pass efficiency",
+    "Passing TD production",
+    "QB/pass rating"
+   ],
+   "home_weaknesses": [
+    "Receiving ball security",
+    "Ball security through the air",
+    "Third-down conversion",
+    "Pass defense",
+    "Fumble recoveries"
+   ]
+  },
+  {
+   "away": "Texans",
+   "home": "Steelers",
+   "kickoff": "2026-12-06T20:20:00-05:00",
+   "network": "NBC",
+   "venue": "Acrisure Stadium",
+   "analysis": {
+    "away_team": "Texans",
+    "home_team": "Steelers",
+    "overall_edge": 0.0547,
+    "lean": "Texans slight matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.7031,
+      "home": 0.2969,
+      "edge": 0.4062
+     },
+     "rushing": {
+      "away": 0.5312,
+      "home": 0.7969,
+      "edge": -0.2656
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.6953,
+      "home": 0.6172,
+      "edge": 0.0781
+     },
+     "third_down": {
+      "away": 0.6016,
+      "home": 0.6016,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Rush ball security",
+    "Ball security through the air",
+    "Receiving ball security",
+    "Pass rush",
+    "Passing TD production"
+   ],
+   "away_weaknesses": [
+    "Rush efficiency",
+    "Fumble recoveries",
+    "Forced fumbles",
+    "Rush first-down rate",
+    "Interceptions"
+   ],
+   "home_strengths": [
+    "Rush first-down rate",
+    "Run defense",
+    "Pass TD prevention",
+    "Rush TD prevention",
+    "Forced fumbles"
+   ],
+   "home_weaknesses": [
+    "Receiving first-down rate",
+    "Pass efficiency",
+    "Receiving efficiency",
+    "Pass protection",
+    "QB/pass rating"
+   ]
+  },
+  {
+   "away": "Cowboys",
+   "home": "Seahawks",
+   "kickoff": "2026-12-07T20:15:00-05:00",
+   "network": "ESPN / ABC",
+   "venue": "Lumen Field",
+   "analysis": {
+    "away_team": "Cowboys",
+    "home_team": "Seahawks",
+    "overall_edge": 0.2637,
+    "lean": "Cowboys clear matchup edge",
+    "categories": {
+     "passing": {
+      "away": 0.7812,
+      "home": 0.4219,
+      "edge": 0.3594
+     },
+     "rushing": {
+      "away": 0.7344,
+      "home": 0.1719,
+      "edge": 0.5625
+     },
+     "passing_protection_vs_pass_rush": {
+      "away": 0.7109,
+      "home": 0.5781,
+      "edge": 0.1328
+     },
+     "third_down": {
+      "away": 0.7969,
+      "home": 0.7969,
+      "edge": 0.0
+     }
+    }
+   },
+   "away_strengths": [
+    "Third-down conversion",
+    "Passing TD production",
+    "Forced fumbles",
+    "Pass protection",
+    "Receiving first-down rate"
+   ],
+   "away_weaknesses": [
+    "Run defense",
+    "Pass coverage",
+    "Pass TD prevention",
+    "Pass defense",
+    "Rush TD prevention"
+   ],
+   "home_strengths": [
+    "Pass defense",
+    "Run defense",
+    "Receiving first-down rate",
+    "Pass coverage",
+    "Pass TD prevention"
+   ],
+   "home_weaknesses": [
+    "Forced fumbles",
+    "Rush ball security",
+    "Rush first-down rate",
+    "Ball security through the air",
+    "Rush efficiency"
+   ]
+  }
+ ]
+}

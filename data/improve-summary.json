@@ -1,7 +1,7 @@
 {
   "improved": false,
-  "hit_rate": 0.6990291262135923,
-  "n": 103,
+  "hit_rate": 0.6864406779661016,
+  "n": 118,
   "params": {
     "best_props_min_rate": 0.85,
     "best_props_alt_rate": 0.75
