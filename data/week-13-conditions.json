@@ -1,6 +1,6 @@
 {
  "week": 13,
- "updated": "2026-12-04T22:29:45-05:00",
+ "updated": "2026-12-05T16:08:49-05:00",
  "games": [
   {
    "away": "KC",
@@ -129,14 +129,6 @@
      "position": "G",
      "status": "IR",
      "injury": "Achilles",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAR",
-     "player": "Davis Allen",
-     "position": "TE",
-     "status": "IR",
-     "injury": "Ankle",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -524,6 +516,15 @@
    },
    "injuries": [
     {
+     "team": "CIN",
+     "player": "Demetrius Knight Jr.",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "CLE",
      "player": "Derek Barnett",
      "position": "DE",
@@ -550,30 +551,12 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "CIN",
-     "player": "Demetrius Knight Jr.",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Knight (knee) is listed as questionable for Sunday's game against the Browns, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "CLE",
      "player": "Denzel Boston",
      "position": "WR",
      "status": "Questionable",
      "injury": "Quadriceps",
      "note": "Boston (quadriceps) remained a non-participant at Friday's practice, Daniel Oyefusi of ESPN.com reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "CLE",
-     "player": "Harold Fannin Jr.",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Concussion",
-     "note": "Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -676,14 +659,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "WAS",
-     "player": "Dyami Brown",
-     "position": "WR",
-     "status": "IR",
-     "injury": "Calf",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "TEN",
      "player": "Fernando Carmona",
      "position": "G",
@@ -716,6 +691,15 @@
      "injury": "Shoulder",
      "practice_latest": "Full Participation in Practice",
      "note": "Tate (shoulder/neck) is listed as questionable for Sunday's game against the Commanders after returning to a full practice Friday.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Dyami Brown",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Calf",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -785,7 +769,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Watson (concussion/rib) is practicing Friday and appears on track to clear the protocol for head injuries before Sunday's game at New Orleans, Rob Demovsky of ESPN.com reports.",
+     "note": "Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -970,7 +954,7 @@
      "position": "QB",
      "status": "Questionable",
      "injury": "Personal",
-     "note": "Purdy won't travel with the 49ers ahead of Sunday's game at the Giants and now is listed as questionable for that matchup due to personal reasons, Matt Barrows of The Athletic reports.",
+     "note": "Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1015,7 +999,7 @@
      "position": "QB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear.",
+     "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1179,8 +1163,7 @@
      "position": "QB",
      "status": "Questionable",
      "injury": "Concussion",
-     "practice_latest": "Full Participation in Practice",
-     "note": "Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports.",
+     "note": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1667,7 +1650,6 @@
      "position": "WR",
      "status": "IR",
      "injury": "Shoulder",
-     "practice_latest": "Full Participation in Practice",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1796,15 +1778,6 @@
     },
     {
      "team": "HOU",
-     "player": "Jake Hummel",
-     "position": "LB",
-     "status": "Out",
-     "injury": "Abdomen",
-     "note": "Hummel (abdomen) is out for Sunday night's game against the Steelers.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "HOU",
      "player": "Kayshon Boutte",
      "position": "WR",
      "status": "Out",
@@ -1847,11 +1820,28 @@
     },
     {
      "team": "HOU",
+     "player": "Jake Hummel",
+     "position": "LB",
+     "status": "IR",
+     "injury": "Abdomen",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PIT",
+     "player": "Gennings Dunker",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
      "player": "Marvin Harrison Jr.",
      "position": "WR",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Harrison (hamstring) is listed as questionable for Sunday night's game against the Steelers.",
+     "note": "Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1901,6 +1891,15 @@
     "note": "Weather not set by the injury refresh."
    },
    "injuries": [
+    {
+     "team": "SEA",
+     "player": "Jadarian Price",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Knee - ACL",
+     "note": "Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
     {
      "team": "DAL",
      "player": "KaVontae Turpin",
@@ -2004,15 +2003,6 @@
      "status": "Questionable",
      "injury": "Knee",
      "note": "Jones (knee) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "SEA",
-     "player": "Jadarian Price",
-     "position": "RB",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Price (knee) didn't participate in Friday's practice, John Boyle of the Seahawks' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
