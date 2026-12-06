@@ -1,6 +1,6 @@
 {
  "week": 13,
- "updated": "2026-12-06T16:05:14-05:00",
+ "updated": "2026-12-06T17:51:04-05:00",
  "games": [
   {
    "away": "KC",
@@ -273,15 +273,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "ATL",
-     "player": "Michael Penix Jr.",
-     "position": "QB",
-     "status": "Out",
-     "injury": "Shoulder",
-     "note": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "DET",
      "player": "Nick Whiteside",
      "position": "CB",
@@ -355,7 +346,16 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Gibbs (ankle) returned to the sideline in the fourth quarter of Sunday's game against the Falcons and could re-enter the contest, Justin Rogers of DetroitFootball.net reports.",
+     "note": "Lions head coach Dan Campbell said that Gibbs (ankle) was cleared to return to Sunday's 20-12 win over the Falcons in the fourth quarter but didn't check back into the contest for precautionary reasons, Dave Birkett of the Detroit Free P...",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Michael Penix Jr.",
+     "position": "QB",
+     "status": "Questionable",
+     "injury": "Shoulder",
+     "note": "Penix (back) is active for Sunday's Week 13 matchup against the Lions, Marc Raimondi of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -363,8 +363,8 @@
      "player": "Penei Sewell",
      "position": "OT",
      "status": "Questionable",
-     "injury": "Knee",
-     "note": "Sewell (knee) has been ruled out for the rest of Sunday's game against the Falcons, Nolan Bianchi of The Detroit News reports.",
+     "injury": "Knee - MCL",
+     "note": "Head coach Dan Campbell told reporters that the team suspects Sewell sprained the MCL in his right knee during Sunday's 20-12 win over the Falcons, Adam Schefter of ESPN reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -560,6 +560,15 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "CHI",
+     "player": "Caleb Williams",
+     "position": "QB",
+     "status": "Questionable",
+     "injury": "Finger",
+     "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "JAX",
      "player": "Cole Van Lanen",
      "position": "OT",
@@ -610,6 +619,15 @@
      "status": "Out",
      "injury": "Coach's Decision",
      "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CLE",
+     "player": "Carson Schwesinger",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Lower Leg",
+     "note": "Head coach Todd Monken announced after the Browns' 27-10 win over the Bengals that Schwesinger will undergo season-ending surgery later Sunday to repair a fractured right fibula and tibia.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -730,20 +748,11 @@
     },
     {
      "team": "CLE",
-     "player": "Carson Schwesinger",
-     "position": "LB",
+     "player": "Toriano Pride Jr.",
+     "position": "CB",
      "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Schwesinger (ankle) was carted off the field during the third quarter of Sunday's game against the Bengals and will not return.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "CLE",
-     "player": "Quinshon Judkins",
-     "position": "RB",
-     "status": "Questionable",
-     "injury": "Undisclosed",
-     "note": "questionable",
+     "injury": "Concussion",
+     "note": "Pride is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Bengals, Kelsey Russo of the Browns' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -827,15 +836,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "WAS",
-     "player": "Jayden Daniels",
-     "position": "QB",
-     "status": "Out",
-     "injury": "Ankle",
-     "note": "The Commanders downgraded Daniels (ankle) to out for the remainder of Sunday's game against the Titans, Ralph Vacchiano of FoxSports.com reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "TEN",
      "player": "Jaylon Jones",
      "position": "CB",
@@ -911,6 +911,15 @@
      "position": "G",
      "status": "IR",
      "injury": "Foot",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Jayden Daniels",
+     "position": "QB",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Daniels' (ankle) is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1199,6 +1208,15 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "SF",
+     "player": "Malik Mustapha",
+     "position": "S",
+     "status": "Out",
+     "injury": "Forearm",
+     "note": "Head coach Kyle Shanahan said that Mustapha sustained a right forearm fracture during Sunday's 33-23 win over the Giants and will require surgery, Nick Wagoner of ESPN.com reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "NYG",
      "player": "Tavierre Thomas",
      "position": "S",
@@ -1250,11 +1268,11 @@
     },
     {
      "team": "SF",
-     "player": "Malik Mustapha",
-     "position": "S",
+     "player": "C.J. West",
+     "position": "DT",
      "status": "Questionable",
-     "injury": "Forearm",
-     "note": "Mustapha (forearm) has been ruled out for the rest of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports.",
+     "injury": "Knee",
+     "note": "West was ruled out for the remainder of the 49ers' 33-23 win over the Giants on Sunday after being carted off the field with a knee injury with 11:27 remaining in the fourth quarter, Nick Wagoner of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1744,6 +1762,15 @@
      "position": "RB",
      "status": "IR",
      "injury": "Abdomen",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PHI",
+     "player": "Jeremiah Trotter Jr.",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Concussion",
+     "note": "Trotter (concussion) has been ruled out for the remainder of Sunday's game against the Cardinals.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
