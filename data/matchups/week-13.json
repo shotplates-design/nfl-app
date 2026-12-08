@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 13,
  "schedule_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13",
- "schedule_checked": "2026-12-04",
+ "schedule_checked": "2026-12-08",
  "byes": [
   "bal",
   "ind",
@@ -39,8 +39,8 @@
       "edge": 0.1016
      },
      "third_down": {
-      "away": 0.8125,
-      "home": 0.8125,
+      "away": 0.6484,
+      "home": 0.6484,
       "edge": 0.0
      }
     }
@@ -55,7 +55,7 @@
    "away_weaknesses": [
     "Pass rush",
     "Forced fumbles",
-    "off_3rd_attempts",
+    "Third-down conversion",
     "Fumble recoveries",
     "Rush ball security"
    ],
@@ -71,7 +71,7 @@
     "Ball security through the air",
     "Receiving efficiency",
     "Pass rush",
-    "off_3rd_attempts"
+    "Pass efficiency"
    ]
   },
   {
@@ -102,8 +102,8 @@
       "edge": -0.3672
      },
      "third_down": {
-      "away": 0.2812,
-      "home": 0.2812,
+      "away": 0.1719,
+      "home": 0.1719,
       "edge": 0.0
      }
     }
@@ -118,9 +118,9 @@
    "away_weaknesses": [
     "Fumble recoveries",
     "Pass TD prevention",
+    "Third-down conversion",
     "Interceptions",
-    "Forced fumbles",
-    "Pass coverage"
+    "Forced fumbles"
    ],
    "home_strengths": [
     "Rush efficiency",
@@ -130,10 +130,10 @@
     "Forced fumbles"
    ],
    "home_weaknesses": [
+    "Third-down conversion",
     "Ball security through the air",
     "QB/pass rating",
     "Interceptions",
-    "Third-down conversion",
     "Receiving first-down rate"
    ]
   },
@@ -165,8 +165,8 @@
       "edge": 0.4688
      },
      "third_down": {
-      "away": 0.7969,
-      "home": 0.7969,
+      "away": 0.7734,
+      "home": 0.7734,
       "edge": 0.0
      }
     }
@@ -228,8 +228,8 @@
       "edge": 0.4688
      },
      "third_down": {
-      "away": 0.5703,
-      "home": 0.5703,
+      "away": 0.6016,
+      "home": 0.6016,
       "edge": 0.0
      }
     }
@@ -239,7 +239,7 @@
     "Passing TD production",
     "off_3rd_attempts",
     "Pass efficiency",
-    "Third-down conversion"
+    "Rush ball security"
    ],
    "away_weaknesses": [
     "Run defense",
@@ -260,7 +260,7 @@
     "Rush first-down rate",
     "Passing TD production",
     "Rush efficiency",
-    "Third-down conversion"
+    "Run defense"
    ]
   },
   {
@@ -291,8 +291,8 @@
       "edge": -0.0547
      },
      "third_down": {
-      "away": 0.0938,
-      "home": 0.0938,
+      "away": 0.1797,
+      "home": 0.1797,
       "edge": 0.0
      }
     }
@@ -312,18 +312,18 @@
     "Receiving efficiency"
    ],
    "home_strengths": [
-    "off_3rd_attempts",
     "Ball security through the air",
     "Pass protection",
     "Rush first-down rate",
+    "off_3rd_attempts",
     "Rush efficiency"
    ],
    "home_weaknesses": [
-    "Third-down conversion",
     "Forced fumbles",
     "Pass defense",
     "Receiving first-down rate",
-    "Rush TD prevention"
+    "Rush TD prevention",
+    "Receiving efficiency"
    ]
   },
   {
@@ -354,8 +354,8 @@
       "edge": 0.1172
      },
      "third_down": {
-      "away": 0.5547,
-      "home": 0.5547,
+      "away": 0.5391,
+      "home": 0.5391,
       "edge": 0.0
      }
     }
@@ -370,9 +370,9 @@
    "away_weaknesses": [
     "Rush efficiency",
     "Rush first-down rate",
+    "Third-down conversion",
     "Forced fumbles",
-    "Receiving ball security",
-    "Third-down conversion"
+    "Receiving ball security"
    ],
    "home_strengths": [
     "Third-down conversion",
@@ -417,8 +417,8 @@
       "edge": 0.1641
      },
      "third_down": {
-      "away": 0.6484,
-      "home": 0.6484,
+      "away": 0.7422,
+      "home": 0.7422,
       "edge": 0.0
      }
     }
@@ -435,7 +435,7 @@
     "Pass rush",
     "Pass coverage",
     "Rush ball security",
-    "Third-down conversion"
+    "Ball security through the air"
    ],
    "home_strengths": [
     "Pass defense",
@@ -480,8 +480,8 @@
       "edge": 0.0078
      },
      "third_down": {
-      "away": 0.4766,
-      "home": 0.4766,
+      "away": 0.6719,
+      "home": 0.6719,
       "edge": 0.0
      }
     }
@@ -503,16 +503,16 @@
    "home_strengths": [
     "Rush efficiency",
     "Interceptions",
+    "Third-down conversion",
     "Rush first-down rate",
-    "Pass coverage",
-    "Rush TD prevention"
+    "Pass coverage"
    ],
    "home_weaknesses": [
     "Passing TD production",
+    "off_3rd_attempts",
     "Forced fumbles",
     "Pass rush",
-    "Receiving first-down rate",
-    "Receiving efficiency"
+    "Receiving first-down rate"
    ]
   },
   {
@@ -543,8 +543,8 @@
       "edge": 0.0
      },
      "third_down": {
-      "away": 0.0938,
-      "home": 0.0938,
+      "away": 0.1875,
+      "home": 0.1875,
       "edge": 0.0
      }
     }
@@ -558,9 +558,9 @@
    ],
    "away_weaknesses": [
     "Pass rush",
+    "Third-down conversion",
     "Passing TD production",
     "Fumble recoveries",
-    "Third-down conversion",
     "QB/pass rating"
    ],
    "home_strengths": [
@@ -571,11 +571,11 @@
     "Pass defense"
    ],
    "home_weaknesses": [
-    "Third-down conversion",
     "Rush efficiency",
     "Pass efficiency",
     "Receiving efficiency",
-    "QB/pass rating"
+    "QB/pass rating",
+    "Run defense"
    ]
   },
   {
@@ -606,8 +606,8 @@
       "edge": -0.1641
      },
      "third_down": {
-      "away": 0.6094,
-      "home": 0.6094,
+      "away": 0.625,
+      "home": 0.625,
       "edge": 0.0
      }
     }
@@ -669,8 +669,8 @@
       "edge": 0.2344
      },
      "third_down": {
-      "away": 0.3438,
-      "home": 0.3438,
+      "away": 0.3828,
+      "home": 0.3828,
       "edge": 0.0
      }
     }
@@ -698,10 +698,10 @@
    ],
    "home_weaknesses": [
     "Rush first-down rate",
+    "off_3rd_attempts",
     "Receiving efficiency",
     "Passing TD production",
-    "Receiving ball security",
-    "QB/pass rating"
+    "Receiving ball security"
    ]
   },
   {
@@ -732,8 +732,8 @@
       "edge": 0.1797
      },
      "third_down": {
-      "away": 0.5,
-      "home": 0.5,
+      "away": 0.5625,
+      "home": 0.5625,
       "edge": 0.0
      }
     }
@@ -762,9 +762,9 @@
    "home_weaknesses": [
     "Receiving ball security",
     "Ball security through the air",
-    "Third-down conversion",
     "Pass defense",
-    "Fumble recoveries"
+    "Fumble recoveries",
+    "Third-down conversion"
    ]
   },
   {
@@ -795,8 +795,8 @@
       "edge": 0.0781
      },
      "third_down": {
-      "away": 0.6016,
-      "home": 0.6016,
+      "away": 0.6797,
+      "home": 0.6797,
       "edge": 0.0
      }
     }
@@ -826,8 +826,8 @@
     "Receiving first-down rate",
     "Pass efficiency",
     "Receiving efficiency",
-    "Pass protection",
-    "QB/pass rating"
+    "off_3rd_attempts",
+    "Pass protection"
    ]
   },
   {
@@ -858,8 +858,8 @@
       "edge": 0.1328
      },
      "third_down": {
-      "away": 0.7969,
-      "home": 0.7969,
+      "away": 0.75,
+      "home": 0.75,
       "edge": 0.0
      }
     }

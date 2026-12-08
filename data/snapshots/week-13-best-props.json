@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "built_at": "2026-12-04T08:16:41.818209+00:00",
+  "built_at": "2026-12-08T23:57:08.551010+00:00",
   "params": {
     "best_props_min_rate": 0.85,
     "best_props_alt_rate": 0.75
@@ -15,7 +15,7 @@
       "stat": "rushYds",
       "thr": 75,
       "rate": 0.9091,
-      "score": 106.28
+      "score": 106.44
     },
     {
       "slug": "parker-washington",
@@ -25,7 +25,7 @@
       "stat": "recYds",
       "thr": 60,
       "rate": 0.875,
-      "score": 105.3
+      "score": 105.51
     },
     {
       "slug": "jahmyr-gibbs",
@@ -35,7 +35,7 @@
       "stat": "rushYds",
       "thr": 70,
       "rate": 0.8182,
-      "score": 100.78
+      "score": 100.93
     },
     {
       "slug": "nico-collins",
@@ -45,7 +45,7 @@
       "stat": "recYds",
       "thr": 55,
       "rate": 0.8889,
-      "score": 99.5
+      "score": 99.69
     },
     {
       "slug": "jameson-williams",
@@ -55,7 +55,7 @@
       "stat": "recYds",
       "thr": 45,
       "rate": 0.9,
-      "score": 99.23
+      "score": 99.38
     },
     {
       "slug": "bucky-irving",
@@ -65,7 +65,7 @@
       "stat": "rushYds",
       "thr": 45,
       "rate": 1.0,
-      "score": 98.75
+      "score": 98.84
     },
     {
       "slug": "ceedee-lamb",
@@ -85,7 +85,7 @@
       "stat": "recYds",
       "thr": 40,
       "rate": 0.9091,
-      "score": 97.23
+      "score": 97.37
     },
     {
       "slug": "bijan-robinson",
@@ -95,7 +95,7 @@
       "stat": "rushYds",
       "thr": 70,
       "rate": 0.8182,
-      "score": 96.78
+      "score": 96.93
     },
     {
       "slug": "puka-nacua",
@@ -106,6 +106,16 @@
       "thr": 6,
       "rate": 0.8571,
       "score": 96.29
+    },
+    {
+      "slug": "ollie-gordon-ii",
+      "name": "Ollie Gordon II",
+      "team": "mia",
+      "role": "RB",
+      "stat": "rushYds",
+      "thr": 55,
+      "rate": 0.8,
+      "score": 94.59
     },
     {
       "slug": "brock-purdy",
@@ -128,14 +138,14 @@
       "score": 94.54
     },
     {
-      "slug": "ollie-gordon-ii",
-      "name": "Ollie Gordon II",
-      "team": "mia",
+      "slug": "dylan-sampson",
+      "name": "Dylan Sampson",
+      "team": "cle",
       "role": "RB",
-      "stat": "rushYds",
-      "thr": 55,
-      "rate": 0.8,
-      "score": 94.47
+      "stat": "rec",
+      "thr": 3,
+      "rate": 1.0,
+      "score": 94.44
     },
     {
       "slug": "jordan-love",
@@ -146,16 +156,6 @@
       "thr": 195,
       "rate": 0.9091,
       "score": 94.13
-    },
-    {
-      "slug": "dylan-sampson",
-      "name": "Dylan Sampson",
-      "team": "cle",
-      "role": "RB",
-      "stat": "rec",
-      "thr": 3,
-      "rate": 1.0,
-      "score": 94.0
     },
     {
       "slug": "patrick-mahomes",
