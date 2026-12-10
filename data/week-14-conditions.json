@@ -1,6 +1,6 @@
 {
  "week": 14,
- "updated": "2026-12-09T22:56:12-05:00",
+ "updated": "2026-12-10T05:16:10-05:00",
  "games": [
   {
    "away": "MIN",
@@ -993,7 +993,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Coach Shane Steichen noted Wednesday that McGowan (hamstring) has a chance to practice this week, Jake Arthur of Roundtable.ioreports.",
+     "note": "McGowan (hamstring) was listed as a limited participant in Wednesday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1494,7 +1494,7 @@
      "position": "RB",
      "status": "Doubtful",
      "injury": "Knee - MCL",
-     "note": "Vidal (knee) isn't participating in Thursday's practice, Alex Insdorf of BoltBeat.com reports.",
+     "note": "Vidal (knee) isn't participating in Wednesday's practice, Alex Insdorf of BoltBeat.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2096,14 +2096,6 @@
      "position": "S",
      "status": "IR",
      "injury": "Knee",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PIT",
-     "player": "Derrick Harmon",
-     "position": "DT",
-     "status": "IR",
-     "injury": "Foot",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
