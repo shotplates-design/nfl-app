@@ -1,6 +1,6 @@
 {
  "week": 14,
- "updated": "2026-12-10T05:16:10-05:00",
+ "updated": "2026-12-11T01:24:48-05:00",
  "games": [
   {
    "away": "MIN",
@@ -21,7 +21,34 @@
      "position": "LB",
      "status": "Out",
      "injury": "Shoulder",
-     "note": "Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Carson Wentz",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Wentz (coach's decision) is inactive as the Vikings' emergency No. 3 quarterback for Thursday's game at New England.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Channing Canada",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Dametrious Crownover",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -30,7 +57,16 @@
      "position": "QB",
      "status": "Out",
      "injury": "Lower Leg",
-     "note": "Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains \"quite a ways away\" from playing in games, Chad Graff of The Athletic reports.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Eric Gregory",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -39,7 +75,43 @@
      "position": "CB",
      "status": "Out",
      "injury": "Thigh",
-     "note": "Rodgers (thigh) has been ruled out for Thursday's game against the Patriots.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Jakobe Thomas",
+     "position": "S",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Kyle Williams",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Williams is inactive for Thursday night's game against the Vikings, Evan Lazar of the Patriots' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Marcus Bryant",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "MIN",
+     "player": "Max Brosmer",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -48,16 +120,42 @@
      "position": "WR",
      "status": "Out",
      "injury": "Groin",
-     "note": "The Vikings ruled out Price (groin) for Thursday's game against the Patriots.",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "TreVeyon Henderson",
+     "position": "RB",
+     "status": "IR",
+     "injury": "Illness",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Caleb Lomu",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Lomu (knee) will not return to Thursday night's game against the Vikings.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
      "team": "MIN",
-     "player": "Blake Cashman",
-     "position": "LB",
+     "player": "Gavin Bartholomew",
+     "position": "TE",
      "status": "Questionable",
-     "injury": "Back",
-     "note": "Cashman (back) is questionable for Thursday's game against the Patriots.",
+     "injury": "Knee",
+     "note": "Bartholomew (knee) has been ruled out for the remainder of Thursday night's matchup with the Patriots.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NE",
+     "player": "Marcus Jones",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "Chest",
+     "note": "Jones (chest) said after Thursday's loss to Minnesota that he feels he could have returned to the contest if there had been more time, Andrew Callahan of the Boston Herald reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -94,57 +192,12 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "CIN",
-     "player": "Demetrius Knight Jr.",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Knight (knee) did not participate in practice Wednesday, Jay Morrison of SI.com reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "KC",
-     "player": "Jaylon Moore",
-     "position": "OT",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "CIN",
-     "player": "Joe Burrow",
-     "position": "QB",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Burrow (ankle/ribs) was a limited participant in Wednesday's practice, Charlie Goldsmith of FOX19 reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "KC",
-     "player": "Joshua Ezeudu",
-     "position": "G",
-     "status": "Questionable",
-     "injury": "Foot",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "KC",
      "player": "Omarr Norman-Lott",
      "position": "DT",
      "status": "Questionable",
      "injury": "Knee",
      "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "CIN",
-     "player": "Tee Higgins",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Hamstring",
-     "note": "Higgins (hamstring) was listed as a limited participant on Wednesday's injury report, Jay Morrison of SI.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -185,7 +238,7 @@
      "player": "Michael Penix Jr.",
      "position": "QB",
      "status": "IR",
-     "injury": "Shoulder",
+     "injury": "Shoulder - AC Joint",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -202,7 +255,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Collins (concussion) did not participate in Wednesday's practice, Tori McElhaney of the Falcons' official site reports.",
+     "note": "Collins (concussion) wasn't spotted at Thursday's practice, Daniel Flick of The Atlanta Journal-Constitution reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -211,6 +264,15 @@
      "position": "CB",
      "status": "Questionable",
      "injury": "Hamstring",
+     "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Cameron Williams",
+     "position": "OL",
+     "status": "Questionable",
+     "injury": "Illness",
      "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
@@ -229,7 +291,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Quadriceps",
-     "note": "Boston (quadriceps) will practice Wednesday, Scott Petrak of the Elyria Chronicle-Telegram reports.",
+     "note": "Boston (quad) remained limited at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -256,7 +318,7 @@
      "position": "DT",
      "status": "Questionable",
      "injury": "Knee",
-     "note": "questionable",
+     "note": "Dexter (knee) didn't practice Thursday, Tori McElhaney of the Falcons' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -265,7 +327,8 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Groin",
-     "note": "Fannin (groin) isn't practicing Wednesday, Daniel Oyefusi of ESPN.com reports.",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Fannin (groin) logged a limited practice Thursday, Chris Easterling of the Akron Beacon Journal reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -274,8 +337,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Hamstring",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Dotson (hamstring) was a limited practice participant Wednesday.",
+     "note": "Dotson (hamstring) was listed as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -294,7 +356,16 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Concepcion (hamstring) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports.",
+     "note": "Concepcion (hamstring) remained limited at practice Thursday.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Kendal Daniels",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Achilles",
+     "note": "Daniels recorded four tackles (two solo) during Sunday's 20-12 loss versus the Lions.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -303,7 +374,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Foot",
-     "note": "Pitts (foot) was listed as a limited participant on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports.",
+     "note": "Pitts (foot) was downgraded to a non-participant on Thursday's injury report, Tori McElhaney of the Falcons' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -330,7 +401,17 @@
      "position": "DT",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Graham (shoulder) didn't practice Wednesday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Graham (shoulder) was limited in Thursday's practice.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Matthew Bergeron",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Back",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -357,7 +438,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Judkins (concussion) isn't slated to practice Wednesday, Daniel Oyefusi of ESPN.com reports.",
+     "note": "Judkins (concussion) remained a non-participant in practice Thursday, Chris Easterling of the Akron Beacon Journal reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -384,7 +465,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Branch (hamstring) was listed as a limited participant in Wednesday's practice.",
+     "note": "Branch (hamstring) was a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -427,6 +508,7 @@
      "position": "RB",
      "status": "IR",
      "injury": "Back",
+     "practice_latest": "Full Participation in Practice",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -464,6 +546,15 @@
     },
     {
      "team": "TEN",
+     "player": "Cor'Dale Flott",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "Illness",
+     "note": "Flott (illness) did not participate at the Titans' practice Thursday, Turron Davenport of ESPN.com reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "TEN",
      "player": "Dan Moore Jr.",
      "position": "OT",
      "status": "Questionable",
@@ -477,7 +568,7 @@
      "position": "DE",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "questionable",
+     "note": "Moore (ankle) was a limited participant at the Lions' practice Thursday, Tim Twentyman of the team's official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -495,7 +586,16 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Lions head coach Dan Campbell said that Gibbs (ankle) is showing improvement but won't participate in Wednesday's walkthrough practice, Colton Pouncy of The Athletic reports.",
+     "note": "Gibbs (ankle) didn't practice Thursday, Dave Birkett of the Detroit Free Press reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "DET",
+     "player": "Joe Bachie",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -505,15 +605,6 @@
      "status": "Questionable",
      "injury": "Back",
      "note": "Franklin-Myers (back) did not participate in Wednesday's practice, John Glennon of NashvillePost.com reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "TEN",
-     "player": "Terrell Burgess",
-     "position": "S",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -599,7 +690,6 @@
      "position": "QB",
      "status": "IR",
      "injury": "Groin",
-     "practice_latest": "Limited Participation in Practice",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -641,8 +731,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Knee",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Swift was limited at Wednesday's walkthrough due to a knee injury.",
+     "note": "Swift (knee) remained a limited participant on Thursday's injury report, Brad Biggs of the Chicago Tribune reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -669,7 +758,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Quadriceps",
-     "note": "Wayne (quadriceps) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports.",
+     "note": "Wayne (quadriceps) was a non-participant at the Dolphins' practice Thursday, Barry Jackson of the Miami Herald reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -687,7 +776,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",
+     "note": "Gordon (ankle) isn't practicing Thursday, David Furones of the South Florida Sun Sentinel reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -773,7 +862,7 @@
      "position": "LB",
      "status": "Questionable",
      "injury": "Toe",
-     "note": "Sherwood (toe) was a limited participant during Wednesday's practice.",
+     "note": "Sherwood (toe) was estimated to be a limited participant during Wednesday's walkthrough practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -867,7 +956,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Goedert (shoulder) was listed as a non-participant on Wednesday's injury report.",
+     "note": "Goedert (shoulder) isn't practicing Thursday, Andrew DiCecco of InsideTheBirds.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -876,7 +965,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Not Specified",
-     "note": "Smith (glute/elbow) was listed as a limited participant on Wednesday's injury report.",
+     "note": "Smith (glute/elbow) was a limited participant in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -889,20 +978,11 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "PHI",
-     "player": "Elijah Moore",
-     "position": "WR",
+     "team": "IND",
+     "player": "Drew Ogletree",
+     "position": "TE",
      "status": "Questionable",
-     "injury": "Illness",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PHI",
-     "player": "Jalyx Hunt",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Shoulder",
+     "injury": "Knee",
      "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
@@ -935,15 +1015,6 @@
     },
     {
      "team": "PHI",
-     "player": "Jordan Mailata",
-     "position": "OT",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PHI",
      "player": "Kelee Ringo",
      "position": "CB",
      "status": "Questionable",
@@ -962,11 +1033,20 @@
     },
     {
      "team": "PHI",
+     "player": "Landon Dickerson",
+     "position": "G",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PHI",
      "player": "Marcus Epps",
      "position": "S",
      "status": "Questionable",
      "injury": "Foot",
-     "note": "questionable",
+     "note": "Epps (foot) was a limited participant at the Eagles' practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -983,8 +1063,8 @@
      "player": "Riq Woolen",
      "position": "CB",
      "status": "Questionable",
-     "injury": "Undisclosed",
-     "note": "Woolen (undisclosed) did not participate in Wednesday's estimated practice.",
+     "injury": "Quadriceps",
+     "note": "Woolen was listed as a non-participant on Wednesday's estimated practice report due to a quadriceps injury.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -993,7 +1073,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "McGowan (hamstring) was listed as a limited participant in Wednesday's practice.",
+     "note": "McGowan (hamstring) was listed as a non-participant in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1002,7 +1082,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Mallory (hamstring) did not participate in Wednesday's practice.",
+     "note": "Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1065,13 +1145,31 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "HOU",
+     "player": "Trent Brown",
+     "position": "OT",
+     "status": "Doubtful",
+     "injury": "Finger",
+     "note": "Brown underwent surgery on a dislocated finger and is likely to miss Sunday's game against the Commanders, Aaron Wilson of KPRC 2 Houston reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "WAS",
      "player": "Amik Robertson",
      "position": "CB",
      "status": "Questionable",
      "injury": "Ankle",
-     "practice_latest": "Did Not Participate In Practice",
-     "note": "Robertson (ankle) did not practice Wednesday.",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Robertson (ankle) was limited in Thursday's practice.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Charles Omenihu",
+     "position": "DE",
+     "status": "Questionable",
+     "injury": "Calf",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1080,7 +1178,8 @@
      "position": "DE",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Hunter (hamstring) did not participate in Wednesday's practice.",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Hunter (hamstring) was limited in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1089,8 +1188,7 @@
      "position": "LB",
      "status": "Questionable",
      "injury": "Illness",
-     "practice_latest": "Did Not Participate In Practice",
-     "note": "Luvu (illness) did not practice Wednesday.",
+     "note": "Luvu didn't practice Wednesday due to an illness.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1104,15 +1202,6 @@
     },
     {
      "team": "WAS",
-     "player": "Jayden Daniels",
-     "position": "QB",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "WAS",
      "player": "Jordan Magee",
      "position": "LB",
      "status": "Questionable",
@@ -1122,20 +1211,20 @@
     },
     {
      "team": "HOU",
+     "player": "Kayden McDonald",
+     "position": "DT",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "HOU",
      "player": "Kayshon Boutte",
      "position": "WR",
      "status": "Questionable",
      "injury": "Hip",
-     "note": "Boutte (hip) didn't practice Wednesday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "WAS",
-     "player": "Lucas Patrick",
-     "position": "G",
-     "status": "Questionable",
-     "injury": "Back",
-     "note": "questionable",
+     "note": "Boutte (hip) remained a non-participant at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1144,7 +1233,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Neck",
-     "note": "McCaffrey (neck) did not participate in Wednesday's practice.",
+     "note": "McCaffrey (neck) remained sidelined at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1153,16 +1242,8 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Remigio (concussion) was a limited participant at the Texans' practice Wednesday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "WAS",
-     "player": "Sam Cosmi",
-     "position": "G",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "questionable",
+     "practice_latest": "Full Participation in Practice",
+     "note": "Remigio (concussion) was a full participant at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1171,16 +1252,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Dell (shoulder) didn't practice Wednesday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "HOU",
-     "player": "Trent Brown",
-     "position": "OT",
-     "status": "Questionable",
-     "injury": "Finger",
-     "note": "questionable",
+     "note": "Dell (shoulder) was a limited participant at Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1201,12 +1273,21 @@
    },
    "injuries": [
     {
+     "team": "NO",
+     "player": "Barion Brown",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Special-teams coach Phil Galiano said Thursday that Brown (knee) is out for Sunday's game at Carolina, Katherine Terrell of ESPN.com reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "CAR",
      "player": "Ikem Ekwonu",
      "position": "OT",
      "status": "Out",
      "injury": "Knee",
-     "note": "The Panthers designated Ekwonu (knee) to return from the reserve/PUP list Wednesday, Darin Gantt of the Panthers' official site reports.",
+     "note": "Ekwonu (knee) remained limited at Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1228,20 +1309,11 @@
     },
     {
      "team": "NO",
-     "player": "Barion Brown",
-     "position": "WR",
-     "status": "Doubtful",
-     "injury": "Knee",
-     "note": "Brown (knee) is expected to miss time after being injured in Sunday's loss to the Packers, Nick Underhill of NewOrleans.Football reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NO",
      "player": "CJ Donaldson",
      "position": "RB",
      "status": "Questionable",
      "injury": "Knee",
-     "note": "Saints coach Kellen Moore said Monday that Donaldson's knee injury isn't believed to be a long-term issue, but he could miss some time, Katherine Terrell of ESPN.com reports.",
+     "note": "Donaldson (knee) did not participate at the Saints' practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1250,7 +1322,7 @@
      "position": "PK",
      "status": "Questionable",
      "injury": "Hip",
-     "note": "Smyth was listed as a limited participant in Wednesday's walkthrough practice due to a hip injury.",
+     "note": "Smyth (hip) was a limited participant in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1268,16 +1340,25 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Knee",
-     "note": "Waller (knee) didn't practice Wednesday.",
+     "note": "Waller (knee) was listed as a limited participant in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "NO",
-     "player": "David Edwards",
-     "position": "G",
+     "team": "CAR",
+     "player": "Devin Lloyd",
+     "position": "LB",
      "status": "Questionable",
-     "injury": "Shoulder",
+     "injury": "Ankle",
      "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CAR",
+     "player": "Feleipe Franks",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Wrist",
+     "note": "Franks (wrist) was a limited participant at Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1286,7 +1367,7 @@
      "position": "CB",
      "status": "Questionable",
      "injury": "Shin",
-     "note": "questionable",
+     "note": "Emerson (shin) did not participate at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1295,16 +1376,7 @@
      "position": "LB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NO",
-     "player": "Quincy Riley",
-     "position": "CB",
-     "status": "Questionable",
-     "injury": "Back",
-     "note": "questionable",
+     "note": "Jones (ankle) wasn't spotted for a second consecutive practice Thursday, Alex Zietlow of the Charlotte Observer reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1314,6 +1386,15 @@
      "status": "Questionable",
      "injury": "Knee",
      "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CAR",
+     "player": "Tommy Tremble",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Tremble (knee) was a limited participant in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1376,20 +1457,11 @@
     },
     {
      "team": "TB",
-     "player": "Calijah Kancey",
-     "position": "DT",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "TB",
      "player": "Chris Godwin Jr.",
      "position": "WR",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Godwin (shoulder) was a non-participant at Wednesday's practice, Scott Smith of the Buccaneers' official site reports.",
+     "note": "Godwin (shoulder) was a limited participant at Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1402,12 +1474,12 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "BAL",
-     "player": "Jaylinn Hawkins",
-     "position": "S",
+     "team": "TB",
+     "player": "Justin Skule",
+     "position": "OT",
      "status": "Questionable",
-     "injury": "Knee",
-     "note": "Hawkins (knee) was a limited participant at the Ravens' practice Wednesday.",
+     "injury": "Calf",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1421,20 +1493,11 @@
     },
     {
      "team": "BAL",
-     "player": "Olaivavega Ioane",
-     "position": "G",
-     "status": "Questionable",
-     "injury": "Hand",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "BAL",
      "player": "Rashod Bateman",
      "position": "WR",
      "status": "Questionable",
      "injury": "Illness",
-     "note": "Ravens head coach Jesse Minter said that Bateman didn't practice Wednesday due to an illness, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+     "note": "Bateman (illness) remained a non-participant at practice Thursday, Brian Wacker of The Baltimore Sun reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1494,7 +1557,7 @@
      "position": "RB",
      "status": "Doubtful",
      "injury": "Knee - MCL",
-     "note": "Vidal (knee) isn't participating in Wednesday's practice, Alex Insdorf of BoltBeat.com reports.",
+     "note": "Vidal (knee) remained sidelined for Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1503,8 +1566,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Ankle",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Raiders coach Klint Kubiak said that Bowers (ankle) was limited at practice Wednesday, but added that he \"expects (the TE) to go\" Sunday against the Chargers, Levi Edwards of the Raiders' official site reports.",
+     "note": "Bowers (ankle) remained a limited participant in Thursday's practice, Anthony Galaviz of The Fresno Bee reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1541,7 +1603,7 @@
      "position": "TE",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Njoku (shoulder) isn't participating in Wednesday's practice, Alex Insdorf of BoltBeat.com reports.",
+     "note": "Njoku (shoulder) was a limited participant at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1550,16 +1612,18 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Davis (concussion) was a limited participant in Wednesday's practice.",
+     "practice_latest": "Full Participation in Practice",
+     "note": "Davis (concussion) was a full participant at the Chargers' practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
      "team": "LV",
-     "player": "Jermod McCoy",
-     "position": "CB",
+     "player": "JJ Pegues",
+     "position": "DT",
      "status": "Questionable",
-     "injury": "Knee",
-     "note": "McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",
+     "injury": "Elbow",
+     "practice_latest": "Did Not Participate In Practice",
+     "note": "Pegues (elbow) did not practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1577,7 +1641,16 @@
      "position": "DE",
      "status": "Questionable",
      "injury": "Back",
-     "note": "Head coach Klint Kubiak said that Crosby didn't participate in Wednesday's practice due to back soreness, Levi Edwards of the Raiders' official site reports.",
+     "note": "Crosby (back) was a limited participant at practice Thursday.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAC",
+     "player": "Teair Tart",
+     "position": "DT",
+     "status": "Questionable",
+     "injury": "Illness",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1604,7 +1677,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Back",
-     "note": "Coach Jim Harbaugh said that Harris (back) won't practice Wednesday, Eric Smith of the Chargers' official site reports.",
+     "note": "Harris (back) was a limited participant at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1641,6 +1714,14 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "SF",
+     "player": "De'Zhaun Stribling",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Ankle",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "LAR",
      "player": "Ethan Evans",
      "position": "P",
@@ -1657,30 +1738,13 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "LAR",
-     "player": "Omar Speights",
-     "position": "LB",
-     "status": "Doubtful",
-     "injury": "Knee - MCL",
-     "note": "Speights (knee) isn't expected to practice during Week 14 prep, Adam Grosbard of The Orange County Register reported Monday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAR",
-     "player": "Coleman Shelton",
-     "position": "C",
-     "status": "Questionable",
-     "injury": "Hamstring",
-     "note": "Head coach Sean McVay told reporters Monday that he expects Shelton (hamstring) to return to practice during Week 14 prep, Greg Beacham of the Associated Press reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "SF",
      "player": "Deebo Samuel Sr.",
      "position": "WR",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Head coach Kyle Shanahan said Samuel (shoulder) won't practice Wednesday, Nick Wagoner of ESPN reports.",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Samuel (shoulder) was a limited practice participant Thursday, Adam Caplan of SiriusXM NFL Radio reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1694,11 +1758,11 @@
     },
     {
      "team": "LAR",
-     "player": "Kam Curl",
-     "position": "S",
+     "player": "Emmanuel Forbes Jr.",
+     "position": "CB",
      "status": "Questionable",
-     "injury": "Toe",
-     "note": "Curl (toe) was a limited participant in Wednesday's estimated practice, Adam Caplan of SiriusXM NFL Radio reports.",
+     "injury": "Achilles",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1707,7 +1771,8 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Toe",
-     "note": "Williams (toe) won't practice Wednesday, Adam Grosbard of The Orange County Register reports.",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Williams (toe) upgraded to limited practice participation Thursday, Adam Caplan of SiriusXM NFL Radio reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1725,7 +1790,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Achilles",
-     "note": "Head coach Kyle Shanahan said Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports.",
+     "note": "Though Evans (Achilles) wasn't practicing Thursday, he was spotted working out off to the side, Nick Wagoner of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1734,7 +1799,16 @@
      "position": "DE",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "Garrett (hamstring) will not practice Wednesday, Adam Grosbard of the Orange County Register reports.",
+     "note": "Garrett (hamstring/knee) remained sidelined for Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "LAR",
+     "player": "Omar Speights",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Knee - MCL",
+     "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1744,15 +1818,6 @@
      "status": "Questionable",
      "injury": "Knee",
      "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAR",
-     "player": "Tutu Atwell",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Illness",
-     "note": "Atwell (illness) did not participate in Wednesday's estimated practice, Adam Caplan of SiriusXM NFL Radio reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1807,14 +1872,6 @@
     },
     {
      "team": "NYG",
-     "player": "Jaxson Dart",
-     "position": "QB",
-     "status": "IR",
-     "injury": "Knee - Meniscus",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "NYG",
      "player": "Korie Black",
      "position": "CB",
      "status": "IR",
@@ -1853,7 +1910,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Calf",
-     "note": "Skattebo (calf) didn't practice Wednesday, Dan Salomone of the Giants' official site reports.",
+     "note": "Skattebo (calf) was listed as a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1862,7 +1919,7 @@
      "position": "CB",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Hood (concussion) has been ruled out for the remainder of Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",
+     "note": "Hood (concussion) was a limited participant at the Giants' practice Thursday, Matt Citak of the team's official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1871,8 +1928,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Shoulder",
-     "practice_latest": "Did Not Participate In Practice",
-     "note": "Wilson (shoulder) did not practice Wednesday, Bob Condotta of The Seattle Times reports.",
+     "note": "Wilson (shoulder) was upgraded to a limited participant on Thursday's injury report, John Boyle of the Seahawks' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1886,21 +1942,21 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "NYG",
-     "player": "Francis Mauigoa",
-     "position": "OT",
-     "status": "Questionable",
-     "injury": "Neck",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "SEA",
      "player": "Irv Charles",
      "position": "WR",
      "status": "Questionable",
      "injury": "Knee",
      "note": "Charles (knee) was estimated as a limited participant on the Seahawks' official injury report Wednesday, Bob Condotta of The Seattle Times reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "SEA",
+     "player": "Jarran Reed",
+     "position": "DT",
+     "status": "Questionable",
+     "injury": "Toe",
+     "note": "Reed (toe) was a limited participant at the Seahawks' practice Thursday, John Boyle of the team's official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1918,7 +1974,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Heel",
-     "note": "Nabers (heel) was listed as a limited participant on Wednesday's injury report.",
+     "note": "Nabers (heel) remained a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1927,15 +1983,6 @@
      "position": "CB",
      "status": "Questionable",
      "injury": "Hamstring",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "SEA",
-     "player": "Patrick O'Connell",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Toe",
      "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
@@ -1950,10 +1997,10 @@
     },
     {
      "team": "NYG",
-     "player": "Tavierre Thomas",
+     "player": "Tyler Nubin",
      "position": "S",
      "status": "Questionable",
-     "injury": "Hamstring",
+     "injury": "Foot",
      "note": "questionable",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
@@ -2004,7 +2051,7 @@
      "position": "G",
      "status": "Questionable",
      "injury": "Elbow",
-     "note": "Banks (elbow) is questionable to return to Sunday's game against the Saints.",
+     "note": "Banks (elbow/shoulder) was a limited participant at practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2013,8 +2060,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Ribs",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Watson (ribs) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",
+     "note": "Watson (rib) was a limited participant in Thursday's practice, Tom Silverstein of the Milwaukee Journal Sentinel reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2032,8 +2078,7 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Finger",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Jacobs (finger/ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",
+     "note": "Jacobs (finger/ankle) remained a limited participant in Thursday's practice, Tom Silverstein of the Milwaukee Journal Sentinel reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2042,7 +2087,7 @@
      "position": "DE",
      "status": "Questionable",
      "injury": "Toe",
-     "note": "Van Ness (toe) did not participate at the Packers' walkthrough practice Wednesday.",
+     "note": "Van Ness (biceps/toe) will miss a second consecutive practice Thursday, but head coach Matt LaFleur said Thursday that he \"would anticipate\" Van Ness will be available Sunday against the Bills, Weston Hodkiewicz of the Packers' official ...",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2051,8 +2096,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Ankle",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Golden (ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",
+     "note": "Golden (ankle) remained listed as a limited participant on Thursday's injury report, Tom Silverstein of the Milwaukee Journal Sentinel reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2070,7 +2114,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Ribs",
-     "note": "Moore (ribs) was listed as a non-participant at the Packers' walkthrough practice Wednesday.",
+     "note": "Moore (ribs) isn't taking part in Thursday's practice, Donique Yates of the Milwaukee Journal Sentinel reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -2092,6 +2136,15 @@
    "injuries": [
     {
      "team": "PIT",
+     "player": "Donte Kent",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Knee - ACL",
+     "note": "Kent (knee) was a limited participant at the Steelers' practice Thursday.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PIT",
      "player": "DeShon Elliott",
      "position": "S",
      "status": "IR",
@@ -2103,7 +2156,17 @@
      "player": "Matt Dickerson",
      "position": "DE",
      "status": "IR",
-     "injury": "Undisclosed",
+     "injury": "Neck",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Antonio Johnson",
+     "position": "S",
+     "status": "Questionable",
+     "injury": "Shoulder",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Johnson (shoulder) was limited in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2112,7 +2175,8 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "questionable",
+     "practice_latest": "Limited Participation in Practice",
+     "note": "Tuten (ankle/foot) returned to a limited practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2126,29 +2190,20 @@
     },
     {
      "team": "JAX",
-     "player": "Brenton Strange",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Concussion",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Caleb Ransaw",
-     "position": "S",
-     "status": "Questionable",
-     "injury": "Concussion",
-     "note": "Ransaw (concussion) has been ruled out for the rest of Sunday's game against the Bears.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
      "player": "Cole Van Lanen",
      "position": "OT",
      "status": "Questionable",
      "injury": "Knee",
      "note": "Van Lanen (knee) is questionable to return to Sunday's game against the Bears.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PIT",
+     "player": "Darnell Washington",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Washington didn't participate in Thursday's practice due to a knee injury.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2162,20 +2217,11 @@
     },
     {
      "team": "JAX",
-     "player": "Jalen McLeod",
-     "position": "LB",
+     "player": "Jakobi Meyers",
+     "position": "WR",
      "status": "Questionable",
-     "injury": "Concussion",
-     "note": "McLeod has entered the league's concussion protocol and has been ruled out for the rest of Sunday's game against the Bears, John Oehser of the Jaguars' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Kaevon Merriweather",
-     "position": "S",
-     "status": "Questionable",
-     "injury": "Foot",
-     "note": "questionable",
+     "injury": "Ankle",
+     "note": "Meyers (ankle) was a limited participant in Thursday's practice.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2183,8 +2229,17 @@
      "player": "Parker Washington",
      "position": "WR",
      "status": "Questionable",
-     "injury": "Shoulder",
-     "note": "questionable",
+     "injury": "Shoulder - AC Joint",
+     "note": "Washington (shoulder) was listed as a limited participant in Thursday's practice.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Quintin Morris",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Morris (ankle) was a limited participant at the Jaguars' practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2193,16 +2248,16 @@
      "position": "RB",
      "status": "Questionable",
      "injury": "Concussion",
-     "note": "Steelers head coach Mike McCarthy confirmed Monday that Dowdle is in \"good spirits\" after entering concussion protocol following Sunday's 13-10 win over the Texans, Nick Farabaugh of PennLive.com reports.",
+     "note": "Dowdle (concussion) was a limited participant in practice Thursday, Mark Kaboly of 93.7 The Fan Pittsburgh reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "JAX",
-     "player": "Wyatt Milum",
-     "position": "G",
+     "team": "PIT",
+     "player": "Robert Tonyan",
+     "position": "TE",
      "status": "Questionable",
-     "injury": "Concussion",
-     "note": "questionable",
+     "injury": "Illness",
+     "note": "Tonyan (illness) did not participate at the Steelers' practice Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
