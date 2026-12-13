@@ -1,6 +1,6 @@
 {
  "week": 14,
- "updated": "2026-12-12T06:46:48-05:00",
+ "updated": "2026-12-13T00:04:09-05:00",
  "games": [
   {
    "away": "MIN",
@@ -278,14 +278,6 @@
     },
     {
      "team": "ATL",
-     "player": "Samson Ebukam",
-     "position": "DE",
-     "status": "IR",
-     "injury": "Hamstring",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "ATL",
      "player": "Cameron Williams",
      "position": "OL",
      "status": "Questionable",
@@ -318,6 +310,15 @@
      "status": "Questionable",
      "injury": "Ankle",
      "note": "Hall (ankle) is listed as questionable for Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "ATL",
+     "player": "Samson Ebukam",
+     "position": "DE",
+     "status": "Questionable",
+     "injury": "Hamstring",
+     "note": "The Falcons activated Ebukam (hamstring) from injured reserve Saturday, but he remains questionable for Sunday's contest at Cleveland, Tori McElhaney of the team's official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -356,24 +357,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "DET",
-     "player": "Joe Bachie",
-     "position": "LB",
-     "status": "Out",
-     "injury": "Knee",
-     "note": "Bachie (knee) has been ruled out ahead of Sunday's game against the Titans.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "DET",
-     "player": "Penei Sewell",
-     "position": "OT",
-     "status": "Out",
-     "injury": "Knee - MCL",
-     "note": "Lions coach Dan Campbell said Monday there's a \"chance\" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "TEN",
      "player": "Truman Jones",
      "position": "DE",
@@ -400,14 +383,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "DET",
-     "player": "Isiah Pacheco",
-     "position": "RB",
-     "status": "IR",
-     "injury": "Back",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "TEN",
      "player": "Jackson Slater",
      "position": "G",
@@ -417,10 +392,18 @@
     },
     {
      "team": "DET",
-     "player": "Malcolm Rodriguez",
+     "player": "Joe Bachie",
      "position": "LB",
      "status": "IR",
-     "injury": "Ankle",
+     "injury": "Knee",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "DET",
+     "player": "Penei Sewell",
+     "position": "OT",
+     "status": "IR",
+     "injury": "Knee - MCL",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -430,6 +413,15 @@
      "status": "Questionable",
      "injury": "Hamstring",
      "note": "Zavala (hamstring) is questionable for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "DET",
+     "player": "DeAndre Carter",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Abdomen",
+     "note": "Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -448,6 +440,15 @@
      "status": "Questionable",
      "injury": "Shoulder",
      "note": "Rakestraw (shoulder) is listed as questionable for Sunday's game against the Titans.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "DET",
+     "player": "Isiah Pacheco",
+     "position": "RB",
+     "status": "Questionable",
+     "injury": "Back",
+     "note": "The Lions activated Pacheco (back) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Titans.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -667,8 +668,9 @@
      "team": "DEN",
      "player": "Eyioma Uwazurike",
      "position": "DE",
-     "status": "IR",
+     "status": "Questionable",
      "injury": "Shoulder",
+     "note": "The Broncos activated Uwazurike (shoulder) from injured reserve Saturday, but he remains questionable for Sunday's game at the Jets, Aric DiLalla of the team's official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -772,6 +774,15 @@
     },
     {
      "team": "IND",
+     "player": "Seth McGowan",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Hamstring",
+     "note": "McGowan (hamstring) has been downgraded to out for Sunday's game against the Eagles.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "IND",
      "player": "Will Mallory",
      "position": "TE",
      "status": "Out",
@@ -812,14 +823,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "PHI",
-     "player": "Tank Bigsby",
-     "position": "RB",
-     "status": "IR",
-     "injury": "Abdomen",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "IND",
      "player": "Drew Ogletree",
      "position": "TE",
@@ -838,13 +841,12 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "IND",
-     "player": "Seth McGowan",
+     "team": "PHI",
+     "player": "Tank Bigsby",
      "position": "RB",
      "status": "Questionable",
-     "injury": "Hamstring",
-     "practice_latest": "Did Not Participate In Practice",
-     "note": "McGowan (hamstring) is listed as questionable for Sunday's game against the Eagles after he did not practice Friday.",
+     "injury": "Abdomen",
+     "note": "The Eagles activated Bigsby (abdomen) from injured reserve Saturday, but he remains questionable for Sunday's contest versus the Colts.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -910,15 +912,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "WAS",
-     "player": "Luke McCaffrey",
-     "position": "WR",
-     "status": "Out",
-     "injury": "Neck",
-     "note": "McCaffrey (neck) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "HOU",
      "player": "Trent Brown",
      "position": "OT",
@@ -936,19 +929,19 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "HOU",
-     "player": "Jake Hummel",
-     "position": "LB",
-     "status": "IR",
-     "injury": "Abdomen",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "WAS",
      "player": "Laremy Tunsil",
      "position": "OT",
      "status": "IR",
      "injury": "Triceps",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "WAS",
+     "player": "Luke McCaffrey",
+     "position": "WR",
+     "status": "IR",
+     "injury": "Neck",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1002,7 +995,7 @@
      "position": "OT",
      "status": "Out",
      "injury": "Knee",
-     "note": "Ekwonu (knee) is listed as questionable for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",
+     "note": "The Panthers didn't activate Ekwonu (knee) from the reserve/PUP list Saturday, per the NFL's transaction log.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1284,15 +1277,6 @@
     },
     {
      "team": "LAC",
-     "player": "Theo Wease Jr.",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Groin",
-     "note": "Wease (groin) is listed as questionable for Sunday's game against the Raiders.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "LAC",
      "player": "Travis Burke",
      "position": "OT",
      "status": "Questionable",
@@ -1390,7 +1374,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Shoulder",
-     "note": "Samuel (shoulder) is listed as questionable for Sunday's contest against the Rams, Nick Wagoner of ESPN reports.",
+     "note": "Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1408,7 +1392,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Achilles",
-     "note": "Evans (Achilles) is back at practice Friday, Matt Maiocco of NBC Sports Bay Area reports.",
+     "note": "Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1497,14 +1481,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "NYG",
-     "player": "Tyrone Tracy Jr.",
-     "position": "RB",
-     "status": "IR",
-     "injury": "Hamstring",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "SEA",
      "player": "Jarran Reed",
      "position": "DT",
@@ -1529,6 +1505,15 @@
      "status": "Questionable",
      "injury": "Knee",
      "note": "Nelson (knee) is listed as questionable for Sunday's game against the Giants, John Boyle of the Seahawks' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYG",
+     "player": "Tyrone Tracy Jr.",
+     "position": "RB",
+     "status": "Questionable",
+     "injury": "Hamstring",
+     "note": "Tracy (hamstring) was activated from injured reserve Saturday, but he remains questionable for Sunday's game at Seattle, Dan Salomone of the Giants' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1575,14 +1560,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "GB",
-     "player": "Jacob Monk",
-     "position": "C",
-     "status": "IR",
-     "injury": "Quadriceps",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "BUF",
      "player": "Joshua Palmer",
      "position": "WR",
@@ -1597,6 +1574,24 @@
      "status": "Questionable",
      "injury": "Elbow",
      "note": "Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Jacob Monk",
+     "position": "C",
+     "status": "Questionable",
+     "injury": "Quadriceps",
+     "note": "The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Jonathan Ford",
+     "position": "DT",
+     "status": "Questionable",
+     "injury": "Calf",
+     "note": "The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1636,11 +1631,38 @@
    "injuries": [
     {
      "team": "PIT",
+     "player": "Brandin Echols",
+     "position": "CB",
+     "status": "Out",
+     "injury": "Quadriceps",
+     "note": "Echols (quadriceps) has been ruled out for Monday's game at Jacksonville, Mike DeFabo of The Athletic reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PIT",
      "player": "Donte Kent",
      "position": "CB",
      "status": "Out",
      "injury": "Knee - ACL",
-     "note": "Kent (knee) was a limited participant at the Steelers' practice Thursday.",
+     "note": "Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "PIT",
+     "player": "Jack Sawyer",
+     "position": "LB",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Sawyer (knee) has been ruled out for Monday's game in Jacksonville, Mike DeFabo of The Athletic reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "JAX",
+     "player": "Parker Washington",
+     "position": "WR",
+     "status": "Out",
+     "injury": "Shoulder - AC Joint",
+     "note": "Washington (shoulder) has been ruled out for Monday's game against the Steelers, Ryan O'Halloran of The Florida Times-Union reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1669,75 +1691,11 @@
     },
     {
      "team": "JAX",
-     "player": "Antonio Johnson",
-     "position": "S",
-     "status": "Questionable",
-     "injury": "Shoulder",
-     "practice_latest": "Limited Participation in Practice",
-     "note": "Johnson (shoulder) was limited in Thursday's practice.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
      "player": "Bhayshul Tuten",
      "position": "RB",
      "status": "Questionable",
      "injury": "Ankle",
-     "note": "Tuten (ankle) remained a limited participant on Friday's injury report.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PIT",
-     "player": "Brandin Echols",
-     "position": "CB",
-     "status": "Questionable",
-     "injury": "Quadriceps",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Dennis Gardeck",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Neck",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PIT",
-     "player": "Jack Sawyer",
-     "position": "LB",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Jakobi Meyers",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Meyers (ankle) remained listed as limited at practice Friday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Parker Washington",
-     "position": "WR",
-     "status": "Questionable",
-     "injury": "Shoulder - AC Joint",
-     "note": "Washington (shoulder) remained limited at practice Friday.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "JAX",
-     "player": "Quintin Morris",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Ankle",
-     "note": "Morris (ankle) was a limited participant at the Jaguars' practice Thursday.",
+     "note": "Tuten (ankle/foot) is listed as questionable for Monday's game versus the Steelers, Michael DiRocco of ESPN reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1745,18 +1703,8 @@
      "player": "Rico Dowdle",
      "position": "RB",
      "status": "Questionable",
-     "injury": "Concussion",
-     "practice_latest": "Full Participation in Practice",
-     "note": "Dowdle (concussion) was a full participant at Friday's practice, Nick Farabaugh of PennLive.com reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PIT",
-     "player": "Robert Tonyan",
-     "position": "TE",
-     "status": "Questionable",
      "injury": "Illness",
-     "note": "Tonyan (illness) was a limited participant in Friday's practice, Teresa Varley of the Steelers' official site reports.",
+     "note": "Dowdle (concussion/illness) is listed as questionable for Monday's game against the Jaguars, Mike DeFabo of The Athletic reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
