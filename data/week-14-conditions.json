@@ -1,6 +1,6 @@
 {
  "week": 14,
- "updated": "2026-12-13T23:08:21-05:00",
+ "updated": "2026-12-14T01:36:17-05:00",
  "games": [
   {
    "away": "MIN",
@@ -798,14 +798,6 @@
      "position": "QB",
      "status": "IR",
      "injury": "Groin",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "MIA",
-     "player": "Trey Moore",
-     "position": "LB",
-     "status": "IR",
-     "injury": "Ankle",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2360,15 +2352,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "BUF",
-     "player": "Dee Alford",
-     "position": "CB",
-     "status": "Out",
-     "injury": "Arm",
-     "note": "Alford (arm) has been ruled out for the rest of Sunday's game against the Packers.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "GB",
      "player": "Donovan Jennings",
      "position": "G",
@@ -2451,15 +2434,6 @@
     },
     {
      "team": "GB",
-     "player": "Tucker Kraft",
-     "position": "TE",
-     "status": "Out",
-     "injury": "Knee",
-     "note": "Kraft (knee) has been ruled out for  the remainder of Sunday's game against the Bills.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "GB",
      "player": "Collin Oliver",
      "position": "DE",
      "status": "IR",
@@ -2484,12 +2458,30 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "BUF",
+     "player": "Dee Alford",
+     "position": "CB",
+     "status": "Questionable",
+     "injury": "Arm",
+     "note": "Alford (arm) has been ruled out for the rest of Sunday's game against the Packers.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "GB",
      "player": "Karl Brooks",
      "position": "DT",
      "status": "Questionable",
      "injury": "Knee",
      "note": "Brooks (knee) has been ruled out for the remainder of Sunday night's contest against the Bills.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Tucker Kraft",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Head coach Matt LaFleur said after Sunday's 40-37 loss to the Bills that Kraft didn't damage the ACL in his left knee, but the injury may be season ending considering there are four games left in the campaign, Rob Demovsky of ESPN.com re...",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
