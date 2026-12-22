@@ -1,0 +1,191 @@
+{
+  "season": 2026,
+  "week": 15,
+  "built_at": "2026-12-22T19:52:16.905141+00:00",
+  "params": {
+    "best_props_min_rate": 0.85,
+    "best_props_alt_rate": 0.75
+  },
+  "props": [
+    {
+      "slug": "parker-washington",
+      "name": "Parker Washington",
+      "team": "jax",
+      "role": "WR/TE",
+      "stat": "recYds",
+      "thr": 60,
+      "rate": 0.875,
+      "score": 105.74
+    },
+    {
+      "slug": "ceedee-lamb",
+      "name": "CeeDee Lamb",
+      "team": "dal",
+      "role": "WR/TE",
+      "stat": "recYds",
+      "thr": 70,
+      "rate": 0.7692,
+      "score": 102.77
+    },
+    {
+      "slug": "drake-london",
+      "name": "Drake London",
+      "team": "atl",
+      "role": "WR/TE",
+      "stat": "recYds",
+      "thr": 60,
+      "rate": 0.7692,
+      "score": 101.51
+    },
+    {
+      "slug": "zay-flowers",
+      "name": "Zay Flowers",
+      "team": "bal",
+      "role": "WR/TE",
+      "stat": "recYds",
+      "thr": 65,
+      "rate": 0.8182,
+      "score": 100.73
+    },
+    {
+      "slug": "jameson-williams",
+      "name": "Jameson Williams",
+      "team": "det",
+      "role": "WR/TE",
+      "stat": "recYds",
+      "thr": 45,
+      "rate": 0.9091,
+      "score": 99.92
+    },
+    {
+      "slug": "bucky-irving",
+      "name": "Bucky Irving",
+      "team": "tb",
+      "role": "RB",
+      "stat": "rushYds",
+      "thr": 45,
+      "rate": 1.0,
+      "score": 99.18
+    },
+    {
+      "slug": "justin-jefferson",
+      "name": "Justin Jefferson",
+      "team": "min",
+      "role": "WR/TE",
+      "stat": "recYds",
+      "thr": 55,
+      "rate": 0.75,
+      "score": 98.35
+    },
+    {
+      "slug": "ashton-jeanty",
+      "name": "Ashton Jeanty",
+      "team": "lv",
+      "role": "RB",
+      "stat": "rec",
+      "thr": 3,
+      "rate": 1.0,
+      "score": 97.16
+    },
+    {
+      "slug": "zach-charbonnet",
+      "name": "Zach Charbonnet",
+      "team": "sea",
+      "role": "RB",
+      "stat": "rushYds",
+      "thr": 55,
+      "rate": 0.8333,
+      "score": 96.33
+    },
+    {
+      "slug": "brock-purdy",
+      "name": "Brock Purdy",
+      "team": "sf",
+      "role": "QB",
+      "stat": "passYds",
+      "thr": 205,
+      "rate": 0.9167,
+      "score": 95.72
+    },
+    {
+      "slug": "kenneth-walker-iii",
+      "name": "Kenneth Walker III",
+      "team": "kc",
+      "role": "RB",
+      "stat": "rushYds",
+      "thr": 55,
+      "rate": 0.9,
+      "score": 95.0
+    },
+    {
+      "slug": "chuba-hubbard",
+      "name": "Chuba Hubbard",
+      "team": "car",
+      "role": "RB",
+      "stat": "rushYds",
+      "thr": 50,
+      "rate": 0.8462,
+      "score": 94.94
+    },
+    {
+      "slug": "jared-goff",
+      "name": "Jared Goff",
+      "team": "det",
+      "role": "QB",
+      "stat": "passYds",
+      "thr": 255,
+      "rate": 0.7692,
+      "score": 93.99
+    },
+    {
+      "slug": "emanuel-wilson",
+      "name": "Emanuel Wilson",
+      "team": "sea",
+      "role": "RB",
+      "stat": "rushYds",
+      "thr": 50,
+      "rate": 0.7778,
+      "score": 92.2
+    },
+    {
+      "slug": "deshaun-watson",
+      "name": "Deshaun Watson",
+      "team": "cle",
+      "role": "QB",
+      "stat": "passYds",
+      "thr": 155,
+      "rate": 0.9,
+      "score": 90.9
+    },
+    {
+      "slug": "j-j-mccarthy",
+      "name": "J.J. McCarthy",
+      "team": "nyg",
+      "role": "QB",
+      "stat": "passYds",
+      "thr": 165,
+      "rate": 0.875,
+      "score": 90.73
+    },
+    {
+      "slug": "tyler-shough",
+      "name": "Tyler Shough",
+      "team": "no",
+      "role": "QB",
+      "stat": "passYds",
+      "thr": 185,
+      "rate": 0.8182,
+      "score": 90.12
+    },
+    {
+      "slug": "bryce-young",
+      "name": "Bryce Young",
+      "team": "car",
+      "role": "QB",
+      "stat": "passYds",
+      "thr": 250,
+      "rate": 0.7692,
+      "score": 89.57
+    }
+  ]
+}
