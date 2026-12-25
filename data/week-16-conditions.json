@@ -1,6 +1,6 @@
 {
  "week": 16,
- "updated": "2026-12-24T21:18:59-05:00",
+ "updated": "2026-12-25T14:12:11-05:00",
  "games": [
   {
    "away": "HOU",
@@ -133,14 +133,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "PHI",
-     "player": "Byron Young",
-     "position": "DT",
-     "status": "IR",
-     "injury": "Pectoral",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "HOU",
      "player": "Dominique Robinson",
      "position": "DE",
@@ -158,18 +150,11 @@
     },
     {
      "team": "PHI",
-     "player": "Joe Milton III",
-     "position": "QB",
-     "status": "IR",
-     "injury": "Ankle",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PHI",
-     "player": "Saquon Barkley",
-     "position": "RB",
-     "status": "IR",
-     "injury": "Neck",
+     "player": "Jeremiah Trotter Jr.",
+     "position": "LB",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Trotter won't return to Thursday's contest against the Texans due to a knee injury.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -209,11 +194,56 @@
     },
     {
      "team": "CHI",
+     "player": "Case Keenum",
+     "position": "QB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CHI",
      "player": "Clark Phillips III",
      "position": "CB",
      "status": "Out",
      "injury": "Knee",
      "note": "Phillips (knee) has been ruled out for Friday's game against Green Bay.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Donovan Jennings",
+     "position": "G",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Jager Burton",
+     "position": "C",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CHI",
+     "player": "Jordan van den Berg",
+     "position": "DT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Kaleb Johnson",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Johnson (coach's decision) is inactive for Friday's game against Chicago.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -232,6 +262,24 @@
      "status": "Out",
      "injury": "Hamstring",
      "note": "Gordon (hamstring) has been ruled out for Friday's game against the Packers.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "CHI",
+     "player": "Salvon Ahmed",
+     "position": "RB",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "Ahmed (coach's decision) is inactive for Friday's Week 16 tilt against Green Bay.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "GB",
+     "player": "Travis Glover",
+     "position": "OT",
+     "status": "Out",
+     "injury": "Coach's Decision",
+     "note": "inactive",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -288,15 +336,6 @@
      "position": "RB",
      "status": "IR",
      "injury": "Thumb",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "GB",
-     "player": "Warren Brinson",
-     "position": "DT",
-     "status": "Questionable",
-     "injury": "Groin",
-     "note": "Brinson (groin) was activated from injured reserve Thursday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -434,7 +473,7 @@
      "position": "CB",
      "status": "Out",
      "injury": "Knee - MCL",
-     "note": "Jobe (knee) has been ruled out for Friday's game against the Seahawks, John Boyle of the Seahawks' official site reports.",
+     "note": "Jobe (knee) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1189,7 +1228,7 @@
      "position": "QB",
      "status": "Out",
      "injury": "Lower Leg",
-     "note": "Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a \"best-case scenario\" for the quarterback, Ian Rapoport of NFL Network reports.",
+     "note": "Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1279,7 +1318,7 @@
      "position": "QB",
      "status": "Questionable",
      "injury": "Chest",
-     "note": "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice.",
+     "note": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -2128,15 +2167,6 @@
     },
     {
      "team": "DET",
-     "player": "Devin Cochran",
-     "position": "OT",
-     "status": "Out",
-     "injury": "Knee - Meniscus",
-     "note": "out",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "DET",
      "player": "Giovanni Manu",
      "position": "OT",
      "status": "Out",
@@ -2227,6 +2257,15 @@
      "status": "Questionable",
      "injury": "Concussion",
      "note": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "DET",
+     "player": "Devin Cochran",
+     "position": "OT",
+     "status": "Questionable",
+     "injury": "Knee - Meniscus",
+     "note": "Cochran (knee) returned to practice Thursday as a limited participant Thursday after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
