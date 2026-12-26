@@ -1,6 +1,6 @@
 {
  "week": 16,
- "updated": "2026-12-25T21:09:17-05:00",
+ "updated": "2026-12-26T12:55:19-05:00",
  "games": [
   {
    "away": "HOU",
@@ -524,6 +524,24 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "BUF",
+     "player": "DJ Moore",
+     "position": "WR",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Pr...",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "BUF",
+     "player": "Dalton Kincaid",
+     "position": "TE",
+     "status": "Questionable",
+     "injury": "Leg",
+     "note": "questionable",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "DEN",
      "player": "Riley Moss",
      "position": "CB",
@@ -832,7 +850,7 @@
      "position": "LB",
      "status": "Questionable",
      "injury": "Groin",
-     "note": "questionable",
+     "note": "Burks (groin) was activated from injured reserve Friday, and he's questionable to suit up against Indianapolis on Saturday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -989,7 +1007,7 @@
      "position": "WR",
      "status": "Out",
      "injury": "Concussion",
-     "note": "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons&#39; official site reports.",
+     "note": "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1075,7 +1093,7 @@
      "position": "OT",
      "status": "Out",
      "injury": "Knee - ACL",
-     "note": "World (knee) was a limited participant in the Chargers' practice Wednesday.",
+     "note": "World (knee) has been ruled out for Sunday's matchup against Miami.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1093,7 +1111,7 @@
      "position": "G",
      "status": "Out",
      "injury": "Ankle",
-     "note": "out",
+     "note": "Savaiinaea (ankle) has been ruled out for Sunday's contest against the Chargers, Marcel Louis-Jacques of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1111,7 +1129,7 @@
      "position": "S",
      "status": "Out",
      "injury": "Neck",
-     "note": "out",
+     "note": "Anderson (neck) has been ruled out for Sunday's tilt against the Chargers, Marcel Louis-Jacques of ESPN.com reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1181,7 +1199,7 @@
      "position": "LB",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "out",
+     "note": "Jennings (hamstring) has been ruled out for Sunday's clash against the Cardinals.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1328,7 +1346,15 @@
      "position": "DE",
      "status": "Out",
      "injury": "Knee",
-     "note": "Baron (knee) has been ruled out for Sunday's game against the Cardinals.",
+     "note": "Baron (knee) has been ruled out for Sunday's battle against New England.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
+     "team": "NYJ",
+     "player": "Anez Cooper",
+     "position": "G",
+     "status": "IR",
+     "injury": "Shoulder",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1389,7 +1415,7 @@
      "position": "QB",
      "status": "Questionable",
      "injury": "Chest",
-     "note": "DeVito (chest/ribs) is listed as questionable for Sunday's game against the Jets.",
+     "note": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1415,7 +1441,7 @@
      "position": "CB",
      "status": "Out",
      "injury": "Knee - ACL",
-     "note": "Kent (knee) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",
+     "note": "Kent (knee) has been ruled out from facing the Panthers on Sunday.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1437,6 +1463,15 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
+     "team": "PIT",
+     "player": "Pat Freiermuth",
+     "position": "TE",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports.",
+     "source_url": "https://www.espn.com/nfl/injuries"
+    },
+    {
      "team": "CAR",
      "player": "Patrick Jones II",
      "position": "LB",
@@ -1451,7 +1486,7 @@
      "position": "CB",
      "status": "Out",
      "injury": "Quadriceps",
-     "note": "out",
+     "note": "Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Panthers.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1504,15 +1539,6 @@
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
-     "team": "PIT",
-     "player": "Chris Boswell",
-     "position": "PK",
-     "status": "Questionable",
-     "injury": "Back",
-     "note": "Boswell (back) is listed as questionable for Sunday's game against the Panthers, Teresa Varley of the Steelers' official site reports.",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
      "team": "CAR",
      "player": "Jalen Coker",
      "position": "WR",
@@ -1528,15 +1554,6 @@
      "status": "Questionable",
      "injury": "Ribs",
      "note": "questionable",
-     "source_url": "https://www.espn.com/nfl/injuries"
-    },
-    {
-     "team": "PIT",
-     "player": "Pat Freiermuth",
-     "position": "TE",
-     "status": "Questionable",
-     "injury": "Knee",
-     "note": "Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week.",
      "source_url": "https://www.espn.com/nfl/injuries"
     }
    ],
@@ -1703,7 +1720,7 @@
      "position": "S",
      "status": "Out",
      "injury": "Back",
-     "note": "out",
+     "note": "Chinn (back) is listed as out for Sunday's game versus the Titans.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1730,7 +1747,7 @@
      "position": "DE",
      "status": "Out",
      "injury": "Hamstring",
-     "note": "out",
+     "note": "Jones (hamstring) has been ruled out for Sunday's Week 16 battle against Las Vegas, Jim Wyatt of the Titans' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1816,7 +1833,7 @@
      "position": "G",
      "status": "Out",
      "injury": "Knee",
-     "note": "out",
+     "note": "Puni (knee) has been ruled out for Sunday's Week 16 tilt against Kansas City, Harrison Rich of the San Francisco Chronicle reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1852,7 +1869,7 @@
      "position": "DT",
      "status": "Out",
      "injury": "Knee",
-     "note": "out",
+     "note": "Norman-Lott (knee/illness) has been ruled out for Sunday's Week 16 clash against the 49ers.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -1912,7 +1929,7 @@
      "position": "WR",
      "status": "Out",
      "injury": "Collarbone",
-     "note": "out",
+     "note": "Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2080,7 +2097,7 @@
      "position": "WR",
      "status": "Questionable",
      "injury": "Ribs",
-     "note": "St. Brown (ribs) was listed as limited on Friday's practice estimate.",
+     "note": "Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
@@ -2125,7 +2142,7 @@
      "position": "OT",
      "status": "Questionable",
      "injury": "Knee - Meniscus",
-     "note": "Cochran (knee) returned to practice Thursday as a limited participant Thursday after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports.",
+     "note": "Cochran (knee) returned to practice Thursday as a limited participant after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports.",
      "source_url": "https://www.espn.com/nfl/injuries"
     },
     {
