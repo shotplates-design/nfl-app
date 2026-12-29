@@ -1,6 +1,6 @@
 {
  "source": "nflverse stats_player week (QB rushing on the passing row)",
- "fetched": "2026-12-22T14:49:42-05:00",
+ "fetched": "2026-12-29T15:38:25-05:00",
  "players": {
   "8439": {
    "name": "Aaron Rodgers",
@@ -201,6 +201,14 @@
      "rushYds": -2.0,
      "rushTd": 0.0,
      "eventId": "2026_15_DAL_LA"
+    },
+    {
+     "date": "Fri 12/25",
+     "opp": "@SEA",
+     "car": 1.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_LA_SEA"
     }
    ]
   },
@@ -326,6 +334,14 @@
      "rushYds": 3.0,
      "rushTd": 0.0,
      "eventId": "2026_15_DET_MIN"
+    },
+    {
+     "date": "Sat 12/26",
+     "opp": "vsWSH",
+     "car": 1.0,
+     "rushYds": 1.0,
+     "rushTd": 1.0,
+     "eventId": "2026_16_WAS_MIN"
     }
    ]
   },
@@ -443,6 +459,14 @@
      "rushYds": -1.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NYJ_ARI"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsNE",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NE_NYJ"
     }
    ]
   },
@@ -597,6 +621,14 @@
      "rushYds": 48.0,
      "rushTd": 3.0,
      "eventId": "2026_15_DAL_LA"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsJAX",
+     "car": 1.0,
+     "rushYds": 4.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_JAX_DAL"
     }
    ]
   },
@@ -714,6 +746,14 @@
      "rushYds": -1.0,
      "rushTd": 0.0,
      "eventId": "2026_15_DET_MIN"
+    },
+    {
+     "date": "Mon 12/28",
+     "opp": "vsNYG",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NYG_DET"
     }
    ]
   },
@@ -823,6 +863,14 @@
      "rushYds": 1.0,
      "rushTd": 0.0,
      "eventId": "2026_15_BAL_PIT"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsCLE",
+     "car": 4.0,
+     "rushYds": 13.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CLE_BAL"
     }
    ]
   },
@@ -1059,6 +1107,14 @@
      "rushYds": 21.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NE_KC"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsSF",
+     "car": 5.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_SF_KC"
     }
    ]
   },
@@ -1197,6 +1253,14 @@
      "rushYds": 32.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NO_TB"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@ATL",
+     "car": 3.0,
+     "rushYds": 16.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_TB_ATL"
     }
    ]
   },
@@ -1314,6 +1378,14 @@
      "rushYds": 47.0,
      "rushTd": 0.0,
      "eventId": "2026_15_CHI_BUF"
+    },
+    {
+     "date": "Fri 12/25",
+     "opp": "@DEN",
+     "car": 4.0,
+     "rushYds": 25.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_BUF_DEN"
     }
    ]
   },
@@ -1407,6 +1479,14 @@
      "rushYds": -1.0,
      "rushTd": 0.0,
      "eventId": "2026_15_SEA_PHI"
+    },
+    {
+     "date": "Fri 12/25",
+     "opp": "vsLAR",
+     "car": 2.0,
+     "rushYds": 3.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_LA_SEA"
     }
    ]
   },
@@ -1590,6 +1670,14 @@
      "rushYds": 3.0,
      "rushTd": 0.0,
      "eventId": "2026_11_IND_HOU"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsTB",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_TB_ATL"
     }
    ]
   },
@@ -1707,6 +1795,14 @@
      "rushYds": 47.0,
      "rushTd": 1.0,
      "eventId": "2026_15_MIA_GB"
+    },
+    {
+     "date": "Fri 12/25",
+     "opp": "@CHI",
+     "car": 1.0,
+     "rushYds": 4.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_GB_CHI"
     }
    ]
   },
@@ -1816,6 +1912,14 @@
      "rushYds": 8.0,
      "rushTd": 0.0,
      "eventId": "2026_15_SF_LAC"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@MIA",
+     "car": 3.0,
+     "rushYds": 14.0,
+     "rushTd": 1.0,
+     "eventId": "2026_16_LAC_MIA"
     }
    ]
   },
@@ -1978,6 +2082,14 @@
      "rushYds": -1.0,
      "rushTd": 0.0,
      "eventId": "2026_15_CIN_CAR"
+    },
+    {
+     "date": "Sat 12/26",
+     "opp": "@IND",
+     "car": 1.0,
+     "rushYds": 8.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CIN_IND"
     }
    ]
   },
@@ -2087,6 +2199,14 @@
      "rushYds": 2.0,
      "rushTd": 0.0,
      "eventId": "2026_14_PIT_JAX"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@DAL",
+     "car": 4.0,
+     "rushYds": 20.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_JAX_DAL"
     }
    ]
   },
@@ -2196,6 +2316,14 @@
      "rushYds": 15.0,
      "rushTd": 0.0,
      "eventId": "2026_15_SF_LAC"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@KC",
+     "car": 2.0,
+     "rushYds": 4.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_SF_KC"
     }
    ]
   },
@@ -2302,6 +2430,14 @@
      "rushYds": 38.0,
      "rushTd": 0.0,
      "eventId": "2026_15_MIA_GB"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsLAC",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_LAC_MIA"
     }
    ]
   },
@@ -2432,6 +2568,14 @@
      "rushYds": 9.0,
      "rushTd": 0.0,
      "eventId": "2026_15_CIN_CAR"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@PIT",
+     "car": 5.0,
+     "rushYds": 24.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CAR_PIT"
     }
    ]
   },
@@ -2549,6 +2693,14 @@
      "rushYds": 15.0,
      "rushTd": 0.0,
      "eventId": "2026_15_JAX_HOU"
+    },
+    {
+     "date": "Thu 12/24",
+     "opp": "@PHI",
+     "car": 5.0,
+     "rushYds": 15.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_HOU_PHI"
     }
    ]
   },
@@ -2666,6 +2818,14 @@
      "rushYds": 0.0,
      "rushTd": 0.0,
      "eventId": "2026_15_DEN_LV"
+    },
+    {
+     "date": "Fri 12/25",
+     "opp": "vsBUF",
+     "car": 1.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_BUF_DEN"
     }
    ]
   },
@@ -2852,6 +3012,14 @@
      "rushYds": 21.0,
      "rushTd": 0.0,
      "eventId": "2026_15_ATL_WAS"
+    },
+    {
+     "date": "Sat 12/26",
+     "opp": "@MIN",
+     "car": 4.0,
+     "rushYds": 7.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_WAS_MIN"
     }
    ]
   },
@@ -2945,6 +3113,14 @@
      "rushYds": 48.0,
      "rushTd": 1.0,
      "eventId": "2026_15_CHI_BUF"
+    },
+    {
+     "date": "Fri 12/25",
+     "opp": "vsGB",
+     "car": 5.0,
+     "rushYds": 6.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_GB_CHI"
     }
    ]
   },
@@ -3062,6 +3238,14 @@
      "rushYds": 8.0,
      "rushTd": 0.0,
      "eventId": "2026_15_IND_TEN"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@LV",
+     "car": 3.0,
+     "rushYds": 15.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_TEN_LV"
     }
    ]
   },
@@ -3245,6 +3429,14 @@
      "rushYds": 1.0,
      "rushTd": 0.0,
      "eventId": "2026_14_NYG_SEA"
+    },
+    {
+     "date": "Mon 12/28",
+     "opp": "@DET",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NYG_DET"
     }
    ]
   },
@@ -3551,6 +3743,14 @@
      "rushYds": 2.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NE_KC"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@NYJ",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NE_NYJ"
     }
    ]
   },
@@ -3731,6 +3931,14 @@
      "rushYds": 22.0,
      "rushTd": 0.0,
      "eventId": "2026_15_CLE_NYG"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@BAL",
+     "car": 4.0,
+     "rushYds": 14.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CLE_BAL"
     }
    ]
   },
@@ -3918,6 +4126,14 @@
      "rushYds": 70.0,
      "rushTd": 1.0,
      "eventId": "2026_15_DEN_LV"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsTEN",
+     "car": 6.0,
+     "rushYds": 16.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_TEN_LV"
     }
    ]
   },
@@ -3963,6 +4179,14 @@
      "rushYds": 20.0,
      "rushTd": 0.0,
      "eventId": "2026_15_SEA_PHI"
+    },
+    {
+     "date": "Thu 12/24",
+     "opp": "vsHOU",
+     "car": 1.0,
+     "rushYds": 5.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_HOU_PHI"
     }
    ]
   },
@@ -4040,6 +4264,14 @@
      "rushYds": -8.0,
      "rushTd": 0.0,
      "eventId": "2026_15_CLE_NYG"
+    },
+    {
+     "date": "Mon 12/28",
+     "opp": "@DET",
+     "car": 2.0,
+     "rushYds": 5.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NYG_DET"
     }
    ]
   },
@@ -4119,6 +4351,14 @@
      "rushYds": 46.0,
      "rushTd": 1.0,
      "eventId": "2026_15_IND_TEN"
+    },
+    {
+     "date": "Sat 12/26",
+     "opp": "vsCIN",
+     "car": 10.0,
+     "rushYds": 83.0,
+     "rushTd": 1.0,
+     "eventId": "2026_16_CIN_IND"
     }
    ]
   },
@@ -4421,6 +4661,14 @@
      "rushYds": 0.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NYJ_ARI"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsNE",
+     "car": 1.0,
+     "rushYds": 7.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NE_NYJ"
     }
    ]
   },
@@ -4442,6 +4690,14 @@
      "rushYds": 5.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NYJ_ARI"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "@NO",
+     "car": 4.0,
+     "rushYds": 22.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_ARI_NO"
     }
    ]
   },
@@ -4568,6 +4824,14 @@
      "rushYds": 14.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NO_TB"
+    },
+    {
+     "date": "Sun 12/27",
+     "opp": "vsARI",
+     "car": 1.0,
+     "rushYds": 8.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_ARI_NO"
     }
    ]
   },
@@ -4618,6 +4882,14 @@
      "rushYds": 0.0,
      "rushTd": 0.0,
      "eventId": "2026_15_CIN_CAR"
+    },
+    {
+     "date": "Sat 12/26",
+     "opp": "@IND",
+     "car": 2.0,
+     "rushYds": 4.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CIN_IND"
     }
    ]
   },
@@ -4722,6 +4994,71 @@
      "rushYds": 0.0,
      "rushTd": 0.0,
      "eventId": "2026_15_NYJ_ARI"
+    }
+   ]
+  },
+  "4248528": {
+   "name": "Christian Watson",
+   "games": [
+    {
+     "date": "Fri 12/25",
+     "opp": "@CHI",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_GB_CHI"
+    }
+   ]
+  },
+  "4429955": {
+   "name": "Will Howard",
+   "games": [
+    {
+     "date": "Sun 12/27",
+     "opp": "vsCAR",
+     "car": 2.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CAR_PIT"
+    }
+   ]
+  },
+  "4683423": {
+   "name": "Riley Leonard",
+   "games": [
+    {
+     "date": "Sat 12/26",
+     "opp": "vsCIN",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_CIN_IND"
+    }
+   ]
+  },
+  "4431465": {
+   "name": "Behren Morton",
+   "games": [
+    {
+     "date": "Sun 12/27",
+     "opp": "@NYJ",
+     "car": 0.0,
+     "rushYds": 0.0,
+     "rushTd": 0.0,
+     "eventId": "2026_16_NE_NYJ"
+    }
+   ]
+  },
+  "4714771": {
+   "name": "Drew Allar",
+   "games": [
+    {
+     "date": "Sun 12/27",
+     "opp": "vsCAR",
+     "car": 1.0,
+     "rushYds": 3.0,
+     "rushTd": 1.0,
+     "eventId": "2026_16_CAR_PIT"
     }
    ]
   }
